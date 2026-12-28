@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GDTF DataVersion="1.2">
+  <FixtureType Name="Sync Lights Bar" ShortName="SyncBar" LongName="Synkitt Sync Lights Pixel Bar" Manufacturer="Synkitt" Description="300-pixel RGB LED bar controlled over Bluetooth LE advertising. Static RGB color, color patterns, motion modes with speed and group size, dimmer and power. Addressable by light ID (1 Master, 2 Slave, 255 All) via the bridge config. Reverse-engineered from the Sync Lights app; driven by the blebridge Art-Net/sACN to BLE bridge." FixtureTypeID="3F2B6C0A-5E41-4C8B-9D17-A0B2C3D4E5F6" Thumbnail="thumbnail" CanHaveChildren="No">
+    <AttributeDefinitions>
+      <ActivationGroups>
+        <ActivationGroup Name="ColorRGB"/>
+      </ActivationGroups>
+      <FeatureGroups>
+        <FeatureGroup Name="Dimmer" Pretty="Dimmer"><Feature Name="Dimmer"/></FeatureGroup>
+        <FeatureGroup Name="Color" Pretty="Color"><Feature Name="RGB"/></FeatureGroup>
+        <FeatureGroup Name="Control" Pretty="Control"><Feature Name="Control"/></FeatureGroup>
+      </FeatureGroups>
+      <Attributes>
+        <Attribute Name="Dimmer" Pretty="Dim" Feature="Dimmer.Dimmer" PhysicalUnit="LuminousIntensity"/>
+        <Attribute Name="ColorAdd_R" Pretty="R" ActivationGroup="ColorRGB" Feature="Color.RGB" PhysicalUnit="ColorComponent" Color="0.640000,0.330000,21.300000"/>
+        <Attribute Name="ColorAdd_G" Pretty="G" ActivationGroup="ColorRGB" Feature="Color.RGB" PhysicalUnit="ColorComponent" Color="0.300000,0.600000,71.800000"/>
+        <Attribute Name="ColorAdd_B" Pretty="B" ActivationGroup="ColorRGB" Feature="Color.RGB" PhysicalUnit="ColorComponent" Color="0.150000,0.060000,7.200000"/>
+        <Attribute Name="Effects1" Pretty="Pattern" Feature="Control.Control" PhysicalUnit="None"/>
+        <Attribute Name="Effects2" Pretty="Mode" Feature="Control.Control" PhysicalUnit="None"/>
+        <Attribute Name="Effects1Rate" Pretty="Speed" Feature="Control.Control" PhysicalUnit="Percent"/>
+        <Attribute Name="Effects1Adjust1" Pretty="Group" Feature="Control.Control" PhysicalUnit="None"/>
+        <Attribute Name="Control1" Pretty="Ctrl" Feature="Control.Control" PhysicalUnit="None"/>
+      </Attributes>
+    </AttributeDefinitions>
+    <Wheels/>
+    <PhysicalDescriptions>
+      <Emitters/>
+      <Filters/>
+      <ColorSpace Mode="sRGB"/>
+      <DMXProfiles/>
+      <CRIs/>
+      <Properties>
+        <OperatingTemperature Low="0" High="40"/>
+        <Weight Value="0.5"/>
+        <LegHeight Value="0"/>
+      </Properties>
+    </PhysicalDescriptions>
+    <Models>
+      <Model Name="Bar" Length="1.000000" Width="0.030000" Height="0.030000" PrimitiveType="Cube"/>
+    </Models>
+    <Geometries>
+      <Geometry Name="Body" Model="Bar" Position="{1,0,0,0}{0,1,0,0}{0,0,1,0}{0,0,0,1}">
+        <Beam Name="Beam" Model="Bar" Position="{1,0,0,0}{0,1,0,0}{0,0,1,0}{0,0,0,1}" LampType="LED" PowerConsumption="10.000000" LuminousFlux="300.000000" ColorTemperature="6500.000000" BeamAngle="120.000000" FieldAngle="140.000000" BeamRadius="0.015000" BeamType="Glow" ColorRenderingIndex="80"/>
+      </Geometry>
+    </Geometries>
+    <DMXModes>
+      <DMXMode Name="Standard 10ch" Description="Dimmer, RGB, pattern, 16-bit mode, speed, group size, control" Geometry="Body">
+        <DMXChannels>
+          <DMXChannel DMXBreak="1" Offset="1" Default="0/1" Highlight="255/1" Geometry="Beam">
+            <LogicalChannel Attribute="Dimmer" Snap="No" Master="Grand">
+              <ChannelFunction Name="Dimmer" Attribute="Dimmer" DMXFrom="0/1" Default="0/1" PhysicalFrom="0" PhysicalTo="1"/>
+            </LogicalChannel>
+          </DMXChannel>
+          <DMXChannel DMXBreak="1" Offset="2" Default="255/1" Highlight="255/1" Geometry="Beam">
+            <LogicalChannel Attribute="ColorAdd_R" Snap="No" Master="None">
+              <ChannelFunction Name="Red" Attribute="ColorAdd_R" DMXFrom="0/1" Default="255/1" PhysicalFrom="0" PhysicalTo="1"/>
+            </LogicalChannel>
+          </DMXChannel>
+          <DMXChannel DMXBreak="1" Offset="3" Default="255/1" Highlight="255/1" Geometry="Beam">
+            <LogicalChannel Attribute="ColorAdd_G" Snap="No" Master="None">
+              <ChannelFunction Name="Green" Attribute="ColorAdd_G" DMXFrom="0/1" Default="255/1" PhysicalFrom="0" PhysicalTo="1"/>
+            </LogicalChannel>
+          </DMXChannel>
+          <DMXChannel DMXBreak="1" Offset="4" Default="255/1" Highlight="255/1" Geometry="Beam">
+            <LogicalChannel Attribute="ColorAdd_B" Snap="No" Master="None">
+              <ChannelFunction Name="Blue" Attribute="ColorAdd_B" DMXFrom="0/1" Default="255/1" PhysicalFrom="0" PhysicalTo="1"/>
+            </LogicalChannel>
+          </DMXChannel>
+          <DMXChannel DMXBreak="1" Offset="5" Default="0/1" Highlight="0/1" Geometry="Body">
+            <LogicalChannel Attribute="Effects1" Snap="Yes" Master="None">
+              <ChannelFunction Name="Static Color" Attribute="NoFeature" DMXFrom="0/1" Default="0/1" PhysicalFrom="0" PhysicalTo="0">
+                <ChannelSet Name="Static Color" DMXFrom="0/1"/>
+              </ChannelFunction>
+              <ChannelFunction Name="Pattern" Attribute="Effects1" DMXFrom="10/1" Default="10/1" PhysicalFrom="1" PhysicalTo="5">
+                <ChannelSet Name="Rainbow" DMXFrom="10/1"/>
+                <ChannelSet Name="7 Colors Wave" DMXFrom="20/1"/>
+                <ChannelSet Name="Forward Rainbow" DMXFrom="30/1"/>
+                <ChannelSet Name="Pattern A2" DMXFrom="40/1"/>
+                <ChannelSet Name="Pattern 33" DMXFrom="50/1"/>
+                <ChannelSet Name="Reserved" DMXFrom="60/1"/>
+              </ChannelFunction>
+            </LogicalChannel>
+          </DMXChannel>
+          <DMXChannel DMXBreak="1" Offset="6,7" Default="0/2" Highlight="0/2" Geometry="Body">
+            <LogicalChannel Attribute="Effects2" Snap="Yes" Master="None">
+              <ChannelFunction Name="No Mode" Attribute="NoFeature" DMXFrom="0/2" Default="0/2" PhysicalFrom="0" PhysicalTo="0">
+                <ChannelSet Name="None" DMXFrom="0/2"/>
+              </ChannelFunction>
+              <ChannelFunction Name="Mode" Attribute="Effects2" DMXFrom="256/2" Default="256/2" PhysicalFrom="1" PhysicalTo="281">
+                <!-- MODE-SETS-START -->
+                <ChannelSet Name="RGB Rainbow" DMXFrom="256/2"/>
+                <ChannelSet Name="Reverse RGB Rainbow" DMXFrom="384/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Rainbow" DMXFrom="512/2"/>
+                <ChannelSet Name="7 Colors Rainbow" DMXFrom="640/2"/>
+                <ChannelSet Name="Reverse 7 Colors Rainbow" DMXFrom="768/2"/>
+                <ChannelSet Name="Mirror 7 Colors Rainbow" DMXFrom="896/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Rainbow" DMXFrom="1024/2"/>
+                <ChannelSet Name="RB Rainbow" DMXFrom="1152/2"/>
+                <ChannelSet Name="Reverse RB Rainbow" DMXFrom="1280/2"/>
+                <ChannelSet Name="Mirror Reverse RB Rainbow" DMXFrom="1408/2"/>
+                <ChannelSet Name="RG Rainbow" DMXFrom="1536/2"/>
+                <ChannelSet Name="Reverse RG Rainbow" DMXFrom="1664/2"/>
+                <ChannelSet Name="Mirror Reverse RG Rainbow" DMXFrom="1792/2"/>
+                <ChannelSet Name="GB Rainbow" DMXFrom="1920/2"/>
+                <ChannelSet Name="Reverse GB Rainbow" DMXFrom="2048/2"/>
+                <ChannelSet Name="Mirror Reverse GB Rainbow" DMXFrom="2176/2"/>
+                <ChannelSet Name="RGB Running" DMXFrom="2304/2"/>
+                <ChannelSet Name="Reverse RGB Running" DMXFrom="2432/2"/>
+                <ChannelSet Name="Mirror RGB Running" DMXFrom="2560/2"/>
+                <ChannelSet Name="7 Colors Running" DMXFrom="2688/2"/>
+                <ChannelSet Name="Mirror 7 Colors Running" DMXFrom="2816/2"/>
+                <ChannelSet Name="RB Running" DMXFrom="2944/2"/>
+                <ChannelSet Name="Reverse RB Running" DMXFrom="3072/2"/>
+                <ChannelSet Name="Mirror RB Running" DMXFrom="3200/2"/>
+                <ChannelSet Name="RG Running" DMXFrom="3328/2"/>
+                <ChannelSet Name="Reverse RG Running" DMXFrom="3456/2"/>
+                <ChannelSet Name="GB Running" DMXFrom="3584/2"/>
+                <ChannelSet Name="Reverse GB Running" DMXFrom="3712/2"/>
+                <ChannelSet Name="Mirror GB Running" DMXFrom="3840/2"/>
+                <ChannelSet Name="WB Running" DMXFrom="3968/2"/>
+                <ChannelSet Name="Reverse WB Running" DMXFrom="4096/2"/>
+                <ChannelSet Name="Mirror WB Running" DMXFrom="4224/2"/>
+                <ChannelSet Name="RGB Wave" DMXFrom="4352/2"/>
+                <ChannelSet Name="Reverse RGB Wave" DMXFrom="4480/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Wave" DMXFrom="4608/2"/>
+                <ChannelSet Name="7 Colors Wave" DMXFrom="4736/2"/>
+                <ChannelSet Name="Reverse 7 Colors Wave" DMXFrom="4864/2"/>
+                <ChannelSet Name="Mirror 7 Colors Wave" DMXFrom="4992/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Wave" DMXFrom="5120/2"/>
+                <ChannelSet Name="RB Wave" DMXFrom="5248/2"/>
+                <ChannelSet Name="Reverse RB Wave" DMXFrom="5376/2"/>
+                <ChannelSet Name="Mirror Reverse RB Wave" DMXFrom="5504/2"/>
+                <ChannelSet Name="RG Wave" DMXFrom="5632/2"/>
+                <ChannelSet Name="Reverse RG Wave" DMXFrom="5760/2"/>
+                <ChannelSet Name="Mirror Reverse RG Wave" DMXFrom="5888/2"/>
+                <ChannelSet Name="GB Wave" DMXFrom="6016/2"/>
+                <ChannelSet Name="Reverse GB Wave" DMXFrom="6144/2"/>
+                <ChannelSet Name="Mirror Reverse GB Wave" DMXFrom="6272/2"/>
+                <ChannelSet Name="White Wave" DMXFrom="6400/2"/>
+                <ChannelSet Name="Reverse White Wave" DMXFrom="6528/2"/>
+                <ChannelSet Name="Mirror Reverse White Wave" DMXFrom="6656/2"/>
+                <ChannelSet Name="RGB Tailing" DMXFrom="6784/2"/>
+                <ChannelSet Name="Reverse RGB Tailing" DMXFrom="6912/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Tailing" DMXFrom="7040/2"/>
+                <ChannelSet Name="7 Colors Tailing" DMXFrom="7168/2"/>
+                <ChannelSet Name="Reverse 7 Colors Tailing" DMXFrom="7296/2"/>
+                <ChannelSet Name="Mirror 7 Colors Tailing" DMXFrom="7424/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Tailing" DMXFrom="7552/2"/>
+                <ChannelSet Name="RB Tailing" DMXFrom="7680/2"/>
+                <ChannelSet Name="Reverse RB Tailing" DMXFrom="7808/2"/>
+                <ChannelSet Name="Mirror Reverse RB Tailing" DMXFrom="7936/2"/>
+                <ChannelSet Name="RG Tailing" DMXFrom="8064/2"/>
+                <ChannelSet Name="Reverse RG Tailing" DMXFrom="8192/2"/>
+                <ChannelSet Name="Mirror Reverse RG Tailing" DMXFrom="8320/2"/>
+                <ChannelSet Name="GB Tailing" DMXFrom="8448/2"/>
+                <ChannelSet Name="Reverse GB Tailing" DMXFrom="8576/2"/>
+                <ChannelSet Name="Mirror Reverse GB Tailing" DMXFrom="8704/2"/>
+                <ChannelSet Name="White Tailing" DMXFrom="8832/2"/>
+                <ChannelSet Name="Reverse White Tailing" DMXFrom="8960/2"/>
+                <ChannelSet Name="Mirror Reverse White Tailing" DMXFrom="9088/2"/>
+                <ChannelSet Name="RGB Stretch" DMXFrom="9216/2"/>
+                <ChannelSet Name="7 Colors Stretch" DMXFrom="9344/2"/>
+                <ChannelSet Name="RGB Rainbow Stretch" DMXFrom="9472/2"/>
+                <ChannelSet Name="Reverse RGB Rainbow Stretch" DMXFrom="9600/2"/>
+                <ChannelSet Name="Reverse 7 Colors Rainbow Stretch" DMXFrom="9728/2"/>
+                <ChannelSet Name="RGB Running Stretch" DMXFrom="9856/2"/>
+                <ChannelSet Name="7 Colors Running Stretch" DMXFrom="9984/2"/>
+                <ChannelSet Name="RGB Wave Stretch" DMXFrom="10112/2"/>
+                <ChannelSet Name="Reverse RGB Wave Stretch" DMXFrom="10240/2"/>
+                <ChannelSet Name="Reverse 7 Colors Wave Stretch" DMXFrom="10368/2"/>
+                <ChannelSet Name="RGB Tailing Stretch" DMXFrom="10496/2"/>
+                <ChannelSet Name="7 Colors Tailing Stretch" DMXFrom="10624/2"/>
+                <ChannelSet Name="RGB Stretch Out" DMXFrom="10752/2"/>
+                <ChannelSet Name="Reverse RGB Stretch Out" DMXFrom="10880/2"/>
+                <ChannelSet Name="Mirror RGB Stretch Out" DMXFrom="11008/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Stretch Out" DMXFrom="11136/2"/>
+                <ChannelSet Name="7 Colors Stretch Out" DMXFrom="11264/2"/>
+                <ChannelSet Name="Reverse 7 Colors Stretch Out" DMXFrom="11392/2"/>
+                <ChannelSet Name="Mirror 7 Colors Stretch Out" DMXFrom="11520/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Stretch Out" DMXFrom="11648/2"/>
+                <ChannelSet Name="Reverse RGB Rainbow Stretch Out" DMXFrom="11776/2"/>
+                <ChannelSet Name="Mirror RGB Rainbow Stretch Out" DMXFrom="11904/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Rainbow Stretch Out" DMXFrom="12032/2"/>
+                <ChannelSet Name="7 Colors Rainbow Stretch Out" DMXFrom="12160/2"/>
+                <ChannelSet Name="Reverse 7 Colors Rainbow Stretch Out" DMXFrom="12288/2"/>
+                <ChannelSet Name="Mirror 7 Colors Rainbow Stretch Out" DMXFrom="12416/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Rainbow Stretch Out" DMXFrom="12544/2"/>
+                <ChannelSet Name="Reverse RGB Running Stretch Out" DMXFrom="12672/2"/>
+                <ChannelSet Name="Mirror RGB Running Stretch Out" DMXFrom="12800/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Running Stretch Out" DMXFrom="12928/2"/>
+                <ChannelSet Name="7 Colors Running Stretch Out" DMXFrom="13056/2"/>
+                <ChannelSet Name="Reverse 7 Colors Running Stretch Out" DMXFrom="13184/2"/>
+                <ChannelSet Name="Mirror 7 Colors Running Stretch Out" DMXFrom="13312/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Running Stretch Out" DMXFrom="13440/2"/>
+                <ChannelSet Name="Reverse RGB Wave Stretch Out" DMXFrom="13568/2"/>
+                <ChannelSet Name="Mirror RGB Wave Stretch Out" DMXFrom="13696/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Wave Stretch Out" DMXFrom="13824/2"/>
+                <ChannelSet Name="7 Colors Wave Stretch Out" DMXFrom="13952/2"/>
+                <ChannelSet Name="Reverse 7 Colors Wave Stretch Out" DMXFrom="14080/2"/>
+                <ChannelSet Name="Mirror 7 Colors Wave Stretch Out" DMXFrom="14208/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Wave Stretch Out" DMXFrom="14336/2"/>
+                <ChannelSet Name="Reverse RGB Tailing Stretch Out" DMXFrom="14464/2"/>
+                <ChannelSet Name="Mirror RGB Tailing Stretch Out" DMXFrom="14592/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Tailing Stretch Out" DMXFrom="14720/2"/>
+                <ChannelSet Name="7 Colors Tailing Stretch Out" DMXFrom="14848/2"/>
+                <ChannelSet Name="Reverse 7 Colors Tailing Stretch Out" DMXFrom="14976/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Tailing Stretch Out" DMXFrom="15104/2"/>
+                <ChannelSet Name="RGB Pull-Close" DMXFrom="15232/2"/>
+                <ChannelSet Name="Reverse RGB Pull-Close" DMXFrom="15360/2"/>
+                <ChannelSet Name="7 Colors Pull-Close" DMXFrom="15488/2"/>
+                <ChannelSet Name="Reverse 7 Colors Pull-Close" DMXFrom="15616/2"/>
+                <ChannelSet Name="RGB Rainbow Pull-Close" DMXFrom="15744/2"/>
+                <ChannelSet Name="Reverse RGB Rainbow Pull-Close" DMXFrom="15872/2"/>
+                <ChannelSet Name="7 Colors Rainbow Pull-Close" DMXFrom="16000/2"/>
+                <ChannelSet Name="Reverse 7 Colors Rainbow Pull-Close" DMXFrom="16128/2"/>
+                <ChannelSet Name="Reverse RGB Running Pull-Close" DMXFrom="16256/2"/>
+                <ChannelSet Name="7 Colors Running Pull-Close" DMXFrom="16384/2"/>
+                <ChannelSet Name="Reverse 7 Colors Running Pull-Close" DMXFrom="16512/2"/>
+                <ChannelSet Name="RGB Wave Pull-Close" DMXFrom="16640/2"/>
+                <ChannelSet Name="Reverse RGB Wave Pull-Close" DMXFrom="16768/2"/>
+                <ChannelSet Name="7 Colors Wave Pull-Close" DMXFrom="16896/2"/>
+                <ChannelSet Name="Reverse 7 Colors Wave Pull-Close" DMXFrom="17024/2"/>
+                <ChannelSet Name="Reverse RGB Tailing Pull-Close" DMXFrom="17152/2"/>
+                <ChannelSet Name="7 Colors Tailing Pull-Close" DMXFrom="17280/2"/>
+                <ChannelSet Name="Reverse 7 Colors Tailing Pull-Close" DMXFrom="17408/2"/>
+                <ChannelSet Name="RGB Stack" DMXFrom="17536/2"/>
+                <ChannelSet Name="Reverse RGB Stack" DMXFrom="17664/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Stack" DMXFrom="17792/2"/>
+                <ChannelSet Name="Mirror RGB Stack" DMXFrom="17920/2"/>
+                <ChannelSet Name="7 Colors Stack" DMXFrom="18048/2"/>
+                <ChannelSet Name="Reverse 7 Colors Stack" DMXFrom="18176/2"/>
+                <ChannelSet Name="Mirror 7 Colors Stack" DMXFrom="18304/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Stack" DMXFrom="18432/2"/>
+                <ChannelSet Name="RGB Rainbow Stack" DMXFrom="18560/2"/>
+                <ChannelSet Name="Reverse RGB Rainbow Stack" DMXFrom="18688/2"/>
+                <ChannelSet Name="Mirror RGB Rainbow Stack" DMXFrom="18816/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Rainbow Stack" DMXFrom="18944/2"/>
+                <ChannelSet Name="7 Colors Rainbow Stack" DMXFrom="19072/2"/>
+                <ChannelSet Name="Reverse 7 Colors Rainbow Stack" DMXFrom="19200/2"/>
+                <ChannelSet Name="Mirror 7 Colors Rainbow Stack" DMXFrom="19328/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Rainbow Stack" DMXFrom="19456/2"/>
+                <ChannelSet Name="RGB Running Stack" DMXFrom="19584/2"/>
+                <ChannelSet Name="Reverse RGB Running Stack" DMXFrom="19712/2"/>
+                <ChannelSet Name="Mirror RGB Running Stack" DMXFrom="19840/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Running Stack" DMXFrom="19968/2"/>
+                <ChannelSet Name="7 Colors Running Stack" DMXFrom="20096/2"/>
+                <ChannelSet Name="Reverse 7 Colors Running Stack" DMXFrom="20224/2"/>
+                <ChannelSet Name="Mirror 7 Colors Running Stack" DMXFrom="20352/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Running Stack" DMXFrom="20480/2"/>
+                <ChannelSet Name="RGB Wave Stack" DMXFrom="20608/2"/>
+                <ChannelSet Name="Reverse RGB Wave Stack" DMXFrom="20736/2"/>
+                <ChannelSet Name="Mirror RGB Wave Stack" DMXFrom="20864/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Wave Stack" DMXFrom="20992/2"/>
+                <ChannelSet Name="7 Colors Wave Stack" DMXFrom="21120/2"/>
+                <ChannelSet Name="Reverse 7 Colors Wave Stack" DMXFrom="21248/2"/>
+                <ChannelSet Name="Mirror 7 Colors Wave Stack" DMXFrom="21376/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Wave Stack" DMXFrom="21504/2"/>
+                <ChannelSet Name="RGB Tailing Stack" DMXFrom="21632/2"/>
+                <ChannelSet Name="Reverse RGB Tailing Stack" DMXFrom="21760/2"/>
+                <ChannelSet Name="Mirror RGB Tailing Stack" DMXFrom="21888/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Tailing Stack" DMXFrom="22016/2"/>
+                <ChannelSet Name="7 Colors Tailing Stack" DMXFrom="22144/2"/>
+                <ChannelSet Name="Reverse 7 Colors Tailing Stack" DMXFrom="22272/2"/>
+                <ChannelSet Name="Mirror 7 Colors Tailing Stack" DMXFrom="22400/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Tailing Stack" DMXFrom="22528/2"/>
+                <ChannelSet Name="RGB Stack-Pop" DMXFrom="22656/2"/>
+                <ChannelSet Name="Reverse RGB Stack-Pop" DMXFrom="22784/2"/>
+                <ChannelSet Name="Mirror RGB Stack-Pop" DMXFrom="22912/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Stack-Pop" DMXFrom="23040/2"/>
+                <ChannelSet Name="7 Colors Stack-Pop" DMXFrom="23168/2"/>
+                <ChannelSet Name="Reverse 7 Colors Stack-Pop" DMXFrom="23296/2"/>
+                <ChannelSet Name="Mirror 7 Colors Stack-Pop" DMXFrom="23424/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Stack-Pop" DMXFrom="23552/2"/>
+                <ChannelSet Name="RGB Rainbow Stack-Pop" DMXFrom="23680/2"/>
+                <ChannelSet Name="Reverse RGB Rainbow Stack-Pop" DMXFrom="23808/2"/>
+                <ChannelSet Name="Mirror RGB Rainbow Stack-Pop" DMXFrom="23936/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Rainbow Stack-Pop" DMXFrom="24064/2"/>
+                <ChannelSet Name="7 Colors Rainbow Stack-Pop" DMXFrom="24192/2"/>
+                <ChannelSet Name="Reverse 7 Colors Rainbow Stack-Pop" DMXFrom="24320/2"/>
+                <ChannelSet Name="Mirror 7 Colors Rainbow Stack-Pop" DMXFrom="24448/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Rainbow Stack-Pop" DMXFrom="24576/2"/>
+                <ChannelSet Name="RGB Running Stack-Pop" DMXFrom="24704/2"/>
+                <ChannelSet Name="Reverse RGB Running Stack-Pop" DMXFrom="24832/2"/>
+                <ChannelSet Name="Mirror RGB Running Stack-Pop" DMXFrom="24960/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Running Stack-Pop" DMXFrom="25088/2"/>
+                <ChannelSet Name="7 Colors Running Stack-Pop" DMXFrom="25216/2"/>
+                <ChannelSet Name="Reverse 7 Colors Running Stack-Pop" DMXFrom="25344/2"/>
+                <ChannelSet Name="Mirror 7 Colors Running Stack-Pop" DMXFrom="25472/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Running Stack-Pop" DMXFrom="25600/2"/>
+                <ChannelSet Name="RGB Wave Stack-Pop" DMXFrom="25728/2"/>
+                <ChannelSet Name="Reverse RGB Wave Stack-Pop" DMXFrom="25856/2"/>
+                <ChannelSet Name="Mirror RGB Wave Stack-Pop" DMXFrom="25984/2"/>
+                <ChannelSet Name="7 Colors Wave Stack-Pop" DMXFrom="26112/2"/>
+                <ChannelSet Name="Reverse 7 Colors Wave Stack-Pop" DMXFrom="26240/2"/>
+                <ChannelSet Name="Mirror 7 Colors Wave Stack-Pop" DMXFrom="26368/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Wave Stack-Pop" DMXFrom="26496/2"/>
+                <ChannelSet Name="RGB Tailing Stack-Pop" DMXFrom="26624/2"/>
+                <ChannelSet Name="Reverse RGB Tailing Stack-Pop" DMXFrom="26752/2"/>
+                <ChannelSet Name="Mirror RGB Tailing Stack-Pop" DMXFrom="26880/2"/>
+                <ChannelSet Name="Mirror Reverse RGB Tailing Stack-Pop" DMXFrom="27008/2"/>
+                <ChannelSet Name="7 Colors Tailing Stack-Pop" DMXFrom="27136/2"/>
+                <ChannelSet Name="Reverse 7 Colors Tailing Stack-Pop" DMXFrom="27264/2"/>
+                <ChannelSet Name="Mirror 7 Colors Tailing Stack-Pop" DMXFrom="27392/2"/>
+                <ChannelSet Name="Mirror Reverse 7 Colors Tailing Stack-Pop" DMXFrom="27520/2"/>
+                <ChannelSet Name="RGB Fast Fade" DMXFrom="27648/2"/>
+                <ChannelSet Name="YPC Fast Fade" DMXFrom="27776/2"/>
+                <ChannelSet Name="6 Colors Fast Fade" DMXFrom="27904/2"/>
+                <ChannelSet Name="7 Colors Fast Fade" DMXFrom="28032/2"/>
+                <ChannelSet Name="RGB Fade" DMXFrom="28160/2"/>
+                <ChannelSet Name="YPC Fade" DMXFrom="28288/2"/>
+                <ChannelSet Name="7 Colors Fade" DMXFrom="28416/2"/>
+                <ChannelSet Name="RG Fade" DMXFrom="28544/2"/>
+                <ChannelSet Name="GB Fade" DMXFrom="28672/2"/>
+                <ChannelSet Name="RW Fade" DMXFrom="28800/2"/>
+                <ChannelSet Name="GW Fade" DMXFrom="28928/2"/>
+                <ChannelSet Name="YP Fade" DMXFrom="29056/2"/>
+                <ChannelSet Name="YC Fade" DMXFrom="29184/2"/>
+                <ChannelSet Name="PC Fade" DMXFrom="29312/2"/>
+                <ChannelSet Name="RGB Fast Flash" DMXFrom="29440/2"/>
+                <ChannelSet Name="YPC Fast Flash" DMXFrom="29568/2"/>
+                <ChannelSet Name="6 Colors Fast Flash" DMXFrom="29696/2"/>
+                <ChannelSet Name="7 Colors Fast Flash" DMXFrom="29824/2"/>
+                <ChannelSet Name="RGB Flash" DMXFrom="29952/2"/>
+                <ChannelSet Name="YPC Flash" DMXFrom="30080/2"/>
+                <ChannelSet Name="6 Colors Flash" DMXFrom="30208/2"/>
+                <ChannelSet Name="7 Colors Flash" DMXFrom="30336/2"/>
+                <ChannelSet Name="RG Flash" DMXFrom="30464/2"/>
+                <ChannelSet Name="RB Flash" DMXFrom="30592/2"/>
+                <ChannelSet Name="GB Flash" DMXFrom="30720/2"/>
+                <ChannelSet Name="RW Flash" DMXFrom="30848/2"/>
+                <ChannelSet Name="GW Flash" DMXFrom="30976/2"/>
+                <ChannelSet Name="BW Flash" DMXFrom="31104/2"/>
+                <ChannelSet Name="YP Flash" DMXFrom="31232/2"/>
+                <ChannelSet Name="YC Flash" DMXFrom="31360/2"/>
+                <ChannelSet Name="PC Flash" DMXFrom="31488/2"/>
+                <ChannelSet Name="WB Flash" DMXFrom="31616/2"/>
+                <ChannelSet Name="RGB Fast Smooth" DMXFrom="31744/2"/>
+                <ChannelSet Name="YPC Fast Smooth" DMXFrom="31872/2"/>
+                <ChannelSet Name="6 Colors Fast Smooth" DMXFrom="32000/2"/>
+                <ChannelSet Name="7 Colors Fast Smooth" DMXFrom="32128/2"/>
+                <ChannelSet Name="RGB Smooth" DMXFrom="32256/2"/>
+                <ChannelSet Name="YPC Smooth" DMXFrom="32384/2"/>
+                <ChannelSet Name="6 Colors Smooth" DMXFrom="32512/2"/>
+                <ChannelSet Name="7 Colors Smooth" DMXFrom="32640/2"/>
+                <ChannelSet Name="RG Smooth" DMXFrom="32768/2"/>
+                <ChannelSet Name="RB Smooth" DMXFrom="32896/2"/>
+                <ChannelSet Name="GB Smooth" DMXFrom="33024/2"/>
+                <ChannelSet Name="RW Smooth" DMXFrom="33152/2"/>
+                <ChannelSet Name="GW Smooth" DMXFrom="33280/2"/>
+                <ChannelSet Name="BW Smooth" DMXFrom="33408/2"/>
+                <ChannelSet Name="YP Smooth" DMXFrom="33536/2"/>
+                <ChannelSet Name="YC Smooth" DMXFrom="33664/2"/>
+                <ChannelSet Name="PC Smooth" DMXFrom="33792/2"/>
+                <ChannelSet Name="WB Smooth" DMXFrom="33920/2"/>
+                <ChannelSet Name="RGB Fast Strobe" DMXFrom="34048/2"/>
+                <ChannelSet Name="YPC Fast Strobe" DMXFrom="34176/2"/>
+                <ChannelSet Name="6 Colors Fast Strobe" DMXFrom="34304/2"/>
+                <ChannelSet Name="7 Colors Fast Strobe" DMXFrom="34432/2"/>
+                <ChannelSet Name="RGB Strobe" DMXFrom="34560/2"/>
+                <ChannelSet Name="YPC Strobe" DMXFrom="34688/2"/>
+                <ChannelSet Name="6 Colors Strobe" DMXFrom="34816/2"/>
+                <ChannelSet Name="7 Colors Strobe" DMXFrom="34944/2"/>
+                <ChannelSet Name="RG Strobe" DMXFrom="35072/2"/>
+                <ChannelSet Name="RB Strobe" DMXFrom="35200/2"/>
+                <ChannelSet Name="BG Strobe" DMXFrom="35328/2"/>
+                <ChannelSet Name="RW Strobe" DMXFrom="35456/2"/>
+                <ChannelSet Name="WG Strobe" DMXFrom="35584/2"/>
+                <ChannelSet Name="WB Strobe" DMXFrom="35712/2"/>
+                <ChannelSet Name="YP Strobe" DMXFrom="35840/2"/>
+                <ChannelSet Name="CY Strobe" DMXFrom="35968/2"/>
+                <ChannelSet Name="CP Strobe" DMXFrom="36096/2"/>
+                <!-- MODE-SETS-END -->
+              </ChannelFunction>
+            </LogicalChannel>
+          </DMXChannel>
+          <DMXChannel DMXBreak="1" Offset="8" Default="128/1" Highlight="128/1" Geometry="Body">
+            <LogicalChannel Attribute="Effects1Rate" Snap="No" Master="None">
+              <ChannelFunction Name="Speed" Attribute="Effects1Rate" DMXFrom="0/1" Default="128/1" PhysicalFrom="1" PhysicalTo="100"/>
+            </LogicalChannel>
+          </DMXChannel>
+          <DMXChannel DMXBreak="1" Offset="9" Default="46/1" Highlight="46/1" Geometry="Body">
+            <LogicalChannel Attribute="Effects1Adjust1" Snap="Yes" Master="None">
+              <ChannelFunction Name="LEDs per Group" Attribute="Effects1Adjust1" DMXFrom="0/1" Default="46/1" PhysicalFrom="1" PhysicalTo="40"/>
+            </LogicalChannel>
+          </DMXChannel>
+          <DMXChannel DMXBreak="1" Offset="10" Default="0/1" Highlight="0/1" Geometry="Body">
+            <LogicalChannel Attribute="Control1" Snap="Yes" Master="None">
+              <ChannelFunction Name="Control" Attribute="Control1" DMXFrom="0/1" Default="0/1" PhysicalFrom="0" PhysicalTo="1">
+                <ChannelSet Name="Idle" DMXFrom="0/1"/>
+                <ChannelSet Name="Power Off" DMXFrom="10/1"/>
+                <ChannelSet Name="Power On" DMXFrom="20/1"/>
+                <ChannelSet Name="Idle" DMXFrom="30/1"/>
+              </ChannelFunction>
+            </LogicalChannel>
+          </DMXChannel>
+        </DMXChannels>
+        <Relations/>
+        <FTMacros/>
+      </DMXMode>
+    </DMXModes>
+    <Revisions>
+      <Revision Text="Initial profile from BLE protocol capture: static color, patterns, 13 motion modes, speed, group size, dimmer, power. Mode and some pattern IDs pending capture." Date="2026-11-30T09:45:00" UserID="0" ModifiedBy="Claude"/>
+      <Revision Text="v1.0: all 13 motions captured (Rainbow ... Strobe) as named sub-modes on the 16-bit Mode channel; 300 pixels; light-ID addressing (1-6, 255 all) handled by the bridge config; GRB color order set on the bars." Date="2026-12-02T00:20:00" UserID="0" ModifiedBy="Claude"/>
+    </Revisions>
+    <FTPresets/>
+    <Protocols/>
+  </FixtureType>
+</GDTF>
+
+
+
+
+
+
+
+

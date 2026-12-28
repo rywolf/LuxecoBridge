@@ -1,0 +1,336 @@
+6 Colors Fade
+6 Colors Fast Fade
+6 Colors Fast Flash
+6 Colors Fast Smooth
+6 Colors Fast Strobe
+6 Colors Flash
+6 Colors Smooth
+6 Colors Strobe
+7 Colors Fade
+7 Colors Fast Fade
+7 Colors Fast Flash
+7 Colors Fast Smooth
+7 Colors Fast Strobe
+7 Colors Flash
+7 Colors Pull-Close
+7 Colors Rainbow
+7 Colors Rainbow Pull-Close
+7 Colors Rainbow Stack
+7 Colors Rainbow Stack-Pop
+7 Colors Rainbow Stretch
+7 Colors Rainbow Stretch Out
+7 Colors Running
+7 Colors Running Pull-Close
+7 Colors Running Stack
+7 Colors Running Stack-Pop
+7 Colors Running Stretch
+7 Colors Running Stretch Out
+7 Colors Smooth
+7 Colors Stack
+7 Colors Stack-Pop
+7 Colors Stretch
+7 Colors Stretch Out
+7 Colors Strobe
+7 Colors Tailing
+7 Colors Tailing Pull-Close
+7 Colors Tailing Stack
+7 Colors Tailing Stack-Pop
+7 Colors Tailing Stretch
+7 Colors Tailing Stretch Out
+7 Colors Wave
+7 Colors Wave Pull-Close
+7 Colors Wave Stack
+7 Colors Wave Stack-Pop
+7 Colors Wave Stretch
+7 Colors Wave Stretch Out
+BG Strobe
+BW Fade
+BW Flash
+BW Smooth
+CP Strobe
+CY Strobe
+Fade
+Flash
+GB Fade
+GB Flash
+GB Rainbow
+GB Running
+GB Smooth
+GB Tailing
+GB Wave
+GW Fade
+GW Flash
+GW Smooth
+Meteor
+Mirror 7 Colors Rainbow
+Mirror 7 Colors Rainbow Stack
+Mirror 7 Colors Rainbow Stack-Pop
+Mirror 7 Colors Rainbow Stretch Out
+Mirror 7 Colors Running
+Mirror 7 Colors Running Stack
+Mirror 7 Colors Running Stack-Pop
+Mirror 7 Colors Running Stretch Out
+Mirror 7 Colors Stack
+Mirror 7 Colors Stack-Pop
+Mirror 7 Colors Stretch Out
+Mirror 7 Colors Tailing
+Mirror 7 Colors Tailing Stack
+Mirror 7 Colors Tailing Stack-Pop
+Mirror 7 Colors Tailing Stretch Out
+Mirror 7 Colors Wave
+Mirror 7 Colors Wave Stack
+Mirror 7 Colors Wave Stack-Pop
+Mirror 7 Colors Wave Stretch Out
+Mirror GB Rainbow
+Mirror GB Running
+Mirror GB Tailing
+Mirror GB Wave
+Mirror RB Rainbow
+Mirror RB Running
+Mirror RB Tailing
+Mirror RB Wave
+Mirror RG Rainbow
+Mirror RG Running
+Mirror RG Tailing
+Mirror RG Wave
+Mirror RGB Rainbow Stack
+Mirror RGB Rainbow Stack-Pop
+Mirror RGB Rainbow Stretch Out
+Mirror RGB Running
+Mirror RGB Running Stack
+Mirror RGB Running Stack-Pop
+Mirror RGB Running Stretch Out
+Mirror RGB Stack
+Mirror RGB Stack-Pop
+Mirror RGB Stretch Out
+Mirror RGB Tailing
+Mirror RGB Tailing Stack
+Mirror RGB Tailing Stack-Pop
+Mirror RGB Tailing Stretch Out
+Mirror RGB Wave
+Mirror RGB Wave Stack
+Mirror RGB Wave Stack-Pop
+Mirror RGB Wave Stretch Out
+Mirror Reverse 7 Colors Rainbow
+Mirror Reverse 7 Colors Rainbow Stack
+Mirror Reverse 7 Colors Rainbow Stack-Pop
+Mirror Reverse 7 Colors Rainbow Stretch Out
+Mirror Reverse 7 Colors Running
+Mirror Reverse 7 Colors Running Stack
+Mirror Reverse 7 Colors Running Stack-Pop
+Mirror Reverse 7 Colors Running Stretch Out
+Mirror Reverse 7 Colors Stack
+Mirror Reverse 7 Colors Stack-Pop
+Mirror Reverse 7 Colors Stretch Out
+Mirror Reverse 7 Colors Tailing
+Mirror Reverse 7 Colors Tailing Stack
+Mirror Reverse 7 Colors Tailing Stack-Pop
+Mirror Reverse 7 Colors Tailing Stretch Out
+Mirror Reverse 7 Colors Wave
+Mirror Reverse 7 Colors Wave Stack
+Mirror Reverse 7 Colors Wave Stack-Pop
+Mirror Reverse 7 Colors Wave Stretch Out
+Mirror Reverse GB Rainbow
+Mirror Reverse GB Running
+Mirror Reverse GB Tailing
+Mirror Reverse GB Wave
+Mirror Reverse RB Rainbow
+Mirror Reverse RB Running
+Mirror Reverse RB Tailing
+Mirror Reverse RB Wave
+Mirror Reverse RG Rainbow
+Mirror Reverse RG Running
+Mirror Reverse RG Tailing
+Mirror Reverse RG Wave
+Mirror Reverse RGB Rainbow
+Mirror Reverse RGB Rainbow Stack
+Mirror Reverse RGB Rainbow Stack-Pop
+Mirror Reverse RGB Rainbow Stretch Out
+Mirror Reverse RGB Running
+Mirror Reverse RGB Running Stack
+Mirror Reverse RGB Running Stack-Pop
+Mirror Reverse RGB Running Stretch Out
+Mirror Reverse RGB Stack
+Mirror Reverse RGB Stack-Pop
+Mirror Reverse RGB Stretch Out
+Mirror Reverse RGB Tailing
+Mirror Reverse RGB Tailing Stack
+Mirror Reverse RGB Tailing Stack-Pop
+Mirror Reverse RGB Tailing Stretch Out
+Mirror Reverse RGB Wave
+Mirror Reverse RGB Wave Stack
+Mirror Reverse RGB Wave Stack-Pop
+Mirror Reverse RGB Wave Stretch Out
+Mirror Reverse WB Running
+Mirror Reverse White Tailing
+Mirror Reverse White Wave
+Mirror WB Running
+Mirror White Tailing
+Mirror White Wave
+PC Fade
+PC Flash
+PC Smooth
+Pull-Close
+RB Fade
+RB Flash
+RB Rainbow
+RB Running
+RB Smooth
+RB Strobe
+RB Tailing
+RB Wave
+RG Fade
+RG Flash
+RG Rainbow
+RG Running
+RG Smooth
+RG Strobe
+RG Tailing
+RG Wave
+RGB Fade
+RGB Fast Fade
+RGB Fast Flash
+RGB Fast Smooth
+RGB Fast Strobe
+RGB Flash
+RGB Pull-Close
+RGB Rainbow
+RGB Rainbow Pull-Close
+RGB Rainbow Stack
+RGB Rainbow Stack-Pop
+RGB Rainbow Stretch
+RGB Rainbow Stretch Out
+RGB Running
+RGB Running Pull-Close
+RGB Running Stack
+RGB Running Stack-Pop
+RGB Running Stretch
+RGB Running Stretch Out
+RGB Smooth
+RGB Stack
+RGB Stack-Pop
+RGB Stretch
+RGB Stretch Out
+RGB Strobe
+RGB Tailing
+RGB Tailing Pull-Close
+RGB Tailing Stack
+RGB Tailing Stack-Pop
+RGB Tailing Stretch
+RGB Tailing Stretch Out
+RGB Wave
+RGB Wave Pull-Close
+RGB Wave Stack
+RGB Wave Stack-Pop
+RGB Wave Stretch
+RGB Wave Stretch Out
+RW Fade
+RW Flash
+RW Smooth
+RW Strobe
+Rainbow
+Reverse 7 Colors Pull-Close
+Reverse 7 Colors Rainbow
+Reverse 7 Colors Rainbow Pull-Close
+Reverse 7 Colors Rainbow Stack
+Reverse 7 Colors Rainbow Stack-Pop
+Reverse 7 Colors Rainbow Stretch
+Reverse 7 Colors Rainbow Stretch Out
+Reverse 7 Colors Running
+Reverse 7 Colors Running Pull-Close
+Reverse 7 Colors Running Stack
+Reverse 7 Colors Running Stack-Pop
+Reverse 7 Colors Running Stretch
+Reverse 7 Colors Running Stretch Out
+Reverse 7 Colors Stack
+Reverse 7 Colors Stack-Pop
+Reverse 7 Colors Stretch
+Reverse 7 Colors Stretch Out
+Reverse 7 Colors Tailing
+Reverse 7 Colors Tailing Pull-Close
+Reverse 7 Colors Tailing Stack
+Reverse 7 Colors Tailing Stack-Pop
+Reverse 7 Colors Tailing Stretch
+Reverse 7 Colors Tailing Stretch Out
+Reverse 7 Colors Wave
+Reverse 7 Colors Wave Pull-Close
+Reverse 7 Colors Wave Stack
+Reverse 7 Colors Wave Stack-Pop
+Reverse 7 Colors Wave Stretch
+Reverse 7 Colors Wave Stretch Out
+Reverse GB Rainbow
+Reverse GB Running
+Reverse GB Tailing
+Reverse GB Wave
+Reverse RB Rainbow
+Reverse RB Running
+Reverse RB Tailing
+Reverse RB Wave
+Reverse RG Rainbow
+Reverse RG Running
+Reverse RG Tailing
+Reverse RG Wave
+Reverse RGB Pull-Close
+Reverse RGB Rainbow
+Reverse RGB Rainbow Pull-Close
+Reverse RGB Rainbow Stack
+Reverse RGB Rainbow Stack-Pop
+Reverse RGB Rainbow Stretch
+Reverse RGB Rainbow Stretch Out
+Reverse RGB Running
+Reverse RGB Running Pull-Close
+Reverse RGB Running Stack
+Reverse RGB Running Stack-Pop
+Reverse RGB Running Stretch
+Reverse RGB Running Stretch Out
+Reverse RGB Stack
+Reverse RGB Stack-Pop
+Reverse RGB Stretch
+Reverse RGB Stretch Out
+Reverse RGB Tailing
+Reverse RGB Tailing Pull-Close
+Reverse RGB Tailing Stack
+Reverse RGB Tailing Stack-Pop
+Reverse RGB Tailing Stretch
+Reverse RGB Tailing Stretch Out
+Reverse RGB Wave
+Reverse RGB Wave Pull-Close
+Reverse RGB Wave Stack
+Reverse RGB Wave Stack-Pop
+Reverse RGB Wave Stretch
+Reverse RGB Wave Stretch Out
+Reverse WB Running
+Reverse White Tailing
+Reverse White Wave
+Running
+Smooth
+Stack
+Stack-Pop
+Stretch
+Strobe
+Tailing
+Twinkle
+WB Fade
+WB Flash
+WB Running
+WB Smooth
+WB Strobe
+WG Strobe
+Wave
+White Tailing
+White Wave
+YC Fade
+YC Flash
+YC Smooth
+YP Fade
+YP Flash
+YP Smooth
+YP Strobe
+YPC Fade
+YPC Fast Fade
+YPC Fast Flash
+YPC Fast Smooth
+YPC Fast Strobe
+YPC Flash
+YPC Smooth
+YPC Strobe

@@ -1,0 +1,38 @@
+# LUXCEO Mood1 Pro ("RGB Mood Light") - official user manual, key facts
+# Source: FCC ID 2BQTR-MOOD1PRO, User Manual exhibit (fccid.io, document 8588694), manufacturer
+# SHENZHEN DISCOVER TECHNOLOGY CO., LTD, www.luxceo.com, tel 400-6618-101. Read 2026-12-03.
+# The hardware behind the "Sync Lights" / Synkitt app. Bars 1-6 = Mood1 Pro; bars 7-8 = plain Mood1 (5 W).
+
+## LED count (this is the "Pixel Number" in the app's Manage Lights)
+  MOOD1Pro 90 cm  = 46 LEDs
+  MOOD1Pro 120 cm = 64 LEDs
+  "Incorrect LED count may cause partial lighting or slow color transitions in dynamic modes."
+
+## Specs
+  Input DC 5V 2A; battery 3.6 V 5000 mAh 18 Wh; charging ~4.5 h; run time ~3.3-9 h (90 cm) / ~3-7 h (120 cm)
+  Power 4 W (90 cm) / 5 W (120 cm); size 3.34 x 3.34 x 90/120 cm; 1/4"-20 screw hole
+  Radio: Bluetooth LE 2402-2480 MHz (app) + 2.4G RF remote (FCC ID 2BQTR-MR001)
+  Modes: Dynamic light / Static light / Music rhythm (built-in microphone)
+
+## Battery indicator
+  Charging: red light flashes; steady red when fully charged.
+  Low battery: red light flashes until the device powers off and the light goes out.
+
+## Handle buttons
+  ON/OFF (short press = power on / off), MODE + / MODE -, SPEED + / SPEED -, Brightness + / -, AUTO (mode cycle)
+  "3 seconds after the light is turned off via its physical button, neither the App nor any remote control
+   will be able to operate the light."
+
+## RF remote (2.4G, 2x AAA, up to 40 m)
+  Pair: long-press ON (remote indicator flashes red twice). Unpair: long-press OFF. Max 6 remotes per light.
+  Pairing/unpairing only works within 15 seconds after the light is powered on.
+  Remote buttons: ON, OFF, Auto Cycle, Speed +/-, Brightness +/-, Mode +/-, colors (red, green, blue, yellow,
+  orange, pale yellow, purple, light blue, light green, pink, white), Music Sync Mode.
+
+## App setup procedure (verbatim steps)
+  2. Adding/Removing Lights: Turn on the light -> Enable phone Bluetooth -> Open the APP -> Tap settings
+     (top-right) -> Manage Lights -> "+" -> increase the number of lights -> OK (swipe left to delete).
+  3. LED Count Setting: Manage Lights -> select "All" or your light -> set "Pixel Number" to the correct number -> OK.
+  4. RGB Color Order Setting: Manage Lights -> select the light -> "RGB" dropdown -> pick the order until the
+     displayed color matches -> Confirm. (Skip if red/green/blue show correctly on startup.)
+  5. Finalizing: select "All" or your light -> tap "Save to Light". Return to the home screen to control.

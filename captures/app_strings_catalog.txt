@@ -1,0 +1,744 @@
+# All UI label keys (txt*) and settings keys found in the Sync Lights app's Dart snapshot (libapp.so, Flutter 3.5.4 / Dart 3.5.4)
+# Extracted 2026-12-03. These are feature names, not packet bytes: the packet bytes are computed in code, not stored as constants.
+
+## Label keys
+txtAbout
+txtAddCustomGroupModeTitle
+txtAddCustomModeTitle
+txtAddLight
+txtAddressCode
+txtAll
+txtAutoCamera
+txtB
+txtBgColor
+txtBluetoothBusy
+txtBluetoothSending
+txtBubble
+txtCCT
+txtCamera
+txtCancelSync
+txtCeRainbow7Color
+txtCeRainbowGB
+txtCeRainbowRB
+txtCeRainbowRG
+txtCeRainbowRGB
+txtCeReRainbow7Color
+txtCeReRainbowGB
+txtCeReRainbowRB
+txtCeReRainbowRG
+txtCeReRainbowRGB
+txtCeReRunning7Color
+txtCeReRunningGB
+txtCeReRunningRB
+txtCeReRunningRG
+txtCeReRunningRGB
+txtCeReRunningWB
+txtCeReStack7Color
+txtCeReStack7ColorRainbow
+txtCeReStack7ColorRunning
+txtCeReStack7ColorTail
+txtCeReStack7ColorWave
+txtCeReStackPop7Color
+txtCeReStackPop7ColorRainbow
+txtCeReStackPop7ColorRunning
+txtCeReStackPop7ColorTail
+txtCeReStackPop7ColorWave
+txtCeReStackPopRGB
+txtCeReStackPopRGBRainbow
+txtCeReStackPopRGBRunning
+txtCeReStackPopRGBTail
+txtCeReStackPopRGBWave
+txtCeReStackRGB
+txtCeReStackRGBRainbow
+txtCeReStackRGBRunning
+txtCeReStackRGBTail
+txtCeReStackRGBWave
+txtCeReStretchOut7Color
+txtCeReStretchOut7ColorRainbow
+txtCeReStretchOut7ColorRunningH
+txtCeReStretchOut7ColorTail
+txtCeReStretchOut7ColorWave
+txtCeReStretchOutRGB
+txtCeReStretchOutRGBRainbow
+txtCeReStretchOutRGBRunning
+txtCeReStretchOutRGBTail
+txtCeReStretchOutRGBWave
+txtCeReTail7Color
+txtCeReTailGB
+txtCeReTailRB
+txtCeReTailRG
+txtCeReTailRGB
+txtCeReTailWB
+txtCeReWave7Color
+txtCeReWaveGB
+txtCeReWaveRB
+txtCeReWaveRGB
+txtCeReWaveRGp
+txtCeReWaveWB
+txtCeRunning7Color
+txtCeRunningGB
+txtCeRunningRB
+txtCeRunningRG
+txtCeRunningRGB
+txtCeRunningWB
+txtCeStack7Color
+txtCeStack7ColorRainbow
+txtCeStack7ColorRunning
+txtCeStack7ColorTail
+txtCeStack7ColorWave
+txtCeStackPop7Color
+txtCeStackPop7ColorRainbow
+txtCeStackPop7ColorRunning
+txtCeStackPop7ColorTail
+txtCeStackPop7ColorWave
+txtCeStackPopRGB
+txtCeStackPopRGBRainbow
+txtCeStackPopRGBRunning
+txtCeStackPopRGBTail
+txtCeStackPopRGBWave
+txtCeStackRGB
+txtCeStackRGBRainbow
+txtCeStackRGBRunning
+txtCeStackRGBTail
+txtCeStackRGBWave
+txtCeStretchOut7Color
+txtCeStretchOut7ColorRainbow
+txtCeStretchOut7ColorRunning
+txtCeStretchOut7ColorTail
+txtCeStretchOut7ColorWave
+txtCeStretchOutRGB
+txtCeStretchOutRGBRainbow
+txtCeStretchOutRGBRunning
+txtCeStretchOutRGBTail
+txtCeStretchOutRGBWave
+txtCeTail7Color
+txtCeTailGB
+txtCeTailRB
+txtCeTailRG
+txtCeTailRGB
+txtCeTailWB
+txtCeWave7Color
+txtCeWaveGB
+txtCeWaveRB
+txtCeWaveRG
+txtCeWaveRGB
+txtCeWaveWB
+txtChangeProduct
+txtChangeProductHint
+txtClockwise
+txtClose
+txtColor
+txtColorBlue
+txtColorGreen
+txtColorRed
+txtColorType
+txtColorTypeTitle
+txtColors
+txtContinue
+txtCounterClockwise
+txtCustomColors
+txtCustomModeTitle
+txtCustomize
+txtDelete
+txtDirection
+txtDisplayBlue
+txtDisplayGreen
+txtDisplayRed
+txtDisplayTime
+txtDisplayTimeHint
+txtDisplayTrueColor
+txtDisplayType
+txtEdit
+txtEditCustomGroupModeTitle
+txtEditCustomModeTitle
+txtExMic
+txtExMicOff
+txtExMicOn
+txtFade
+txtFadeBW
+txtFadeFast6Colors
+txtFadeFast7Colors
+txtFadeFastRGB
+txtFadeFastYPC
+txtFadeGB
+txtFadeGW
+txtFadePC
+txtFadeRB
+txtFadeRG
+txtFadeRW
+txtFadeSlow6Colors
+txtFadeSlow7Colors
+txtFadeSlowRGB
+txtFadeSlowYPC
+txtFadeWB
+txtFadeYC
+txtFadeYP
+txtFirstInLedCountDialogContent
+txtFirstInLedCountDialogTitle
+txtFirstTestRGBMsg
+txtFlash
+txtFlashBW
+txtFlashFast6Colors
+txtFlashFast7Colors
+txtFlashFastRGB
+txtFlashFastYPC
+txtFlashGB
+txtFlashGW
+txtFlashPC
+txtFlashRB
+txtFlashRG
+txtFlashRW
+txtFlashSlow6Colors
+txtFlashSlow7Colors
+txtFlashSlowRGB
+txtFlashSlowYPC
+txtFlashWB
+txtFlashYC
+txtFlashYP
+txtG
+txtGroup
+txtHead
+txtIcType
+txtImage
+txtInputModeName
+txtLEDCount
+txtLanguage
+txtLanguageSetting
+txtLanguageSystem
+txtLength
+txtLengthGroup
+txtLight
+txtLightning1
+txtLightning2
+txtLongPressWarmWhite
+txtLongPressWhite
+txtManageLight
+txtManageLightsHint1
+txtManageLightsHint2
+txtManageLightsHint3
+txtMaster
+txtMic
+txtMicModeAutoColorMsg
+txtMicModeTitle
+txtMirroring
+txtMusic
+txtMusicModeAutoColor
+txtMusicModeAutoColorMsg
+txtMusicModeBrightness
+txtMusicModeBrightnessMsg
+txtMusicModeCustomColor
+txtMusicModeCustomColorMsg
+txtMusicModeDancingMsg
+txtMusicModeLength
+txtMusicModePullCloseMsg
+txtMusicModeStretchMsg
+txtMusicModeTime
+txtMusicModeTimeMsg
+txtMusicModeTitle
+txtMusicPullClose
+txtName
+txtNextStep
+txtNoCameraPermission
+txtNoMediaPermission
+txtNoMicrophonePermission
+txtNoSong
+txtNoStoragePermission
+txtOffOnHint
+txtOneTime
+txtPixels
+txtPowerOff
+txtPowerOn
+txtPreStep
+txtPreview
+txtPrivacy
+txtPullClose
+txtPullClose7Color
+txtPullClose7ColorRainbow
+txtPullClose7ColorRunning
+txtPullClose7ColorTail
+txtPullClose7ColorWave
+txtPullCloseRGB
+txtPullCloseRGBRainbow
+txtPullCloseRGBRunning
+txtPullCloseRGBTail
+txtPullCloseRGBWave
+txtR
+txtRGBLight
+txtRGBOrder
+txtRGBProducts
+txtRace
+txtRaceBack
+txtRacing
+txtRainbow
+txtRainbow7Color
+txtRainbowGB
+txtRainbowLight
+txtRainbowProducts
+txtRainbowRB
+txtRainbowRG
+txtRainbowRGB
+txtRePullClose7Color
+txtRePullClose7ColorRainbow
+txtRePullClose7ColorRunning
+txtRePullClose7ColorTail
+txtRePullClose7ColorWave
+txtRePullCloseRGB
+txtRePullCloseRGBRainbow
+txtRePullCloseRGBRunning
+txtRePullCloseRGBTail
+txtRePullCloseRGBWave
+txtReRainbow7Color
+txtReRainbowGB
+txtReRainbowRB
+txtReRainbowRG
+txtReRainbowRGB
+txtReRunning7Color
+txtReRunningGB
+txtReRunningRB
+txtReRunningRG
+txtReRunningRGB
+txtReRunningWB
+txtReStack7Color
+txtReStack7ColorRainbow
+txtReStack7ColorRunning
+txtReStack7ColorTail
+txtReStack7ColorWave
+txtReStackPop7Color
+txtReStackPop7ColorRainbow
+txtReStackPop7ColorRunning
+txtReStackPop7ColorTail
+txtReStackPop7ColorWave
+txtReStackPopRGB
+txtReStackPopRGBRainbow
+txtReStackPopRGBRunning
+txtReStackPopRGBTail
+txtReStackPopRGBWave
+txtReStackRGB
+txtReStackRGBRainbow
+txtReStackRGBRunning
+txtReStackRGBTail
+txtReStackRGBWave
+txtReStretch7Color
+txtReStretch7ColorRainbow
+txtReStretch7ColorRunning
+txtReStretch7ColorTail
+txtReStretch7ColorWave
+txtReStretchOut7Color
+txtReStretchOut7ColorRainbow
+txtReStretchOut7ColorRunning
+txtReStretchOut7ColorTail
+txtReStretchOut7ColorWave
+txtReStretchOutRGB
+txtReStretchOutRGBRainbow
+txtReStretchOutRGBRunning
+txtReStretchOutRGBTail
+txtReStretchOutRGBWave
+txtReStretchRGB
+txtReStretchRGBRainbow
+txtReStretchRGBRunning
+txtReStretchRGBTail
+txtReStretchRGBWave
+txtReTail7Color
+txtReTailGB
+txtReTailRB
+txtReTailRG
+txtReTailRGB
+txtReTailWB
+txtReWave7Color
+txtReWaveGB
+txtReWaveRB
+txtReWaveRG
+txtReWaveRGB
+txtReWaveWB
+txtRepeat
+txtReset
+txtResetHint
+txtRunning
+txtRunning7Color
+txtRunningGB
+txtRunningRB
+txtRunningRG
+txtRunningRGB
+txtRunningWB
+txtSaveAddressCode
+txtSaveIdHint
+txtSaveIdLight
+txtSaveToLightHint
+txtScene
+txtScene0
+txtScene1
+txtScene2
+txtScene3
+txtScene4
+txtSelectColor
+txtSelectProduct
+txtSelectSystemColor
+txtSending
+txtSensitivityLevel
+txtSetting
+txtShowOrderTestHint
+txtSingleColor
+txtSkip
+txtSlave
+txtSmooth
+txtSmoothBW
+txtSmoothFast6Colors
+txtSmoothFast7Colors
+txtSmoothFastRGB
+txtSmoothFastYPC
+txtSmoothGB
+txtSmoothGW
+txtSmoothPC
+txtSmoothRB
+txtSmoothRG
+txtSmoothRW
+txtSmoothSlow6Colors
+txtSmoothSlow7Colors
+txtSmoothSlowRGB
+txtSmoothSlowYPC
+txtSmoothWB
+txtSmoothYC
+txtSmoothYP
+txtSpeed
+txtSpeedMsg
+txtStack
+txtStack7Color
+txtStack7ColorRainbow
+txtStack7ColorRunning
+txtStack7ColorTail
+txtStack7ColorWave
+txtStackNum
+txtStackPop
+txtStackPop7Color
+txtStackPop7ColorRainbow
+txtStackPop7ColorRunning
+txtStackPop7ColorTail
+txtStackPop7ColorWave
+txtStackPopRGB
+txtStackPopRGBRainbow
+txtStackPopRGBRunning
+txtStackPopRGBTail
+txtStackPopRGBWave
+txtStackRGB
+txtStackRGBRainbow
+txtStackRGBRunning
+txtStackRGBTail
+txtStackRGBWave
+txtStarTwinkle
+txtStartTimer
+txtStopTimer
+txtStretch
+txtStretch7Color
+txtStretch7ColorRainbow
+txtStretch7ColorRunning
+txtStretch7ColorTail
+txtStretch7ColorWave
+txtStretchOut
+txtStretchOut7Color
+txtStretchOut7ColorRainbow
+txtStretchOut7ColorRunning
+txtStretchOut7ColorTail
+txtStretchOut7ColorWave
+txtStretchOutRGBRainbow
+txtStretchOutRGBRunning
+txtStretchOutRGBTail
+txtStretchOutRGBWave
+txtStretchRGB
+txtStretchRGBRainbow
+txtStretchRGBRunning
+txtStretchRGBTail
+txtStretchRGBWave
+txtSuperDevice
+txtSuperDeviceMsg
+txtSync
+txtSyncAll
+txtSyncAllHint
+txtSyncGuide
+txtSyncHintTitle
+txtSyncHintTitle2
+txtSyncOneStep1
+txtSyncOneStep2
+txtSyncOneStep3
+txtSyncSettings
+txtSyncStep1Btn
+txtSyncStep1Hint1
+txtSyncStep1Hint2
+txtSyncStep1Hint3
+txtSyncStep1Hint4
+txtSyncStep1Title
+txtSyncStep2Btn
+txtSyncStep2Hint1
+txtSyncStep2Hint2
+txtSyncStep2Hint3
+txtSyncStep2Hint4
+txtSyncStep2Title
+txtSyncSupport
+txtSyncToSetting
+txtSyncTwoStep1
+txtSyncTwoStep11
+txtSyncTwoStep2
+txtSyncTwoStep3
+txtSyncWarnContent
+txtSyncWarnTitle
+txtSystem0
+txtSystem1
+txtSystem10
+txtSystem11
+txtSystem12
+txtSystem13
+txtSystem14
+txtSystem15
+txtSystem16
+txtSystem17
+txtSystem2
+txtSystem3
+txtSystem4
+txtSystem5
+txtSystem6
+txtSystem7
+txtSystem8
+txtSystem9
+txtSystemColors
+txtTVColor
+txtTVColorAuto
+txtTVColorMsg
+txtTail7Color
+txtTailGB
+txtTailRB
+txtTailRG
+txtTailRGB
+txtTailWB
+txtTestRGB
+txtTimer
+txtTimerHintOff
+txtTimerHintOn
+txtToastTestRGBError
+txtToastTestRGBResult
+txtTurnOff
+txtTurnOn
+txtTutorialDelete
+txtTutorialPickDrag
+txtTutorialSetting
+txtTutorialTitle
+txtTwinkle
+txtTwinkleBW
+txtTwinkleFast6Colors
+txtTwinkleFast7Colors
+txtTwinkleFastRGB
+txtTwinkleFastYPC
+txtTwinkleGB
+txtTwinkleGW
+txtTwinklePC
+txtTwinkleRB
+txtTwinkleRG
+txtTwinkleRW
+txtTwinkleSlow6Colors
+txtTwinkleSlow7Colors
+txtTwinkleSlowRGB
+txtTwinkleSlowYPC
+txtTwinkleWB
+txtTwinkleYC
+txtTwinkleYP
+txtUpdateLight
+txtUpdateRGBLightsHint
+txtUpdateRainbowLightsHint
+txtUpdateVersion
+txtVersion
+txtWarmWhite
+txtWave
+txtWave7Color
+txtWaveGB
+txtWaveRB
+txtWaveRG
+txtWaveRGB
+txtWaveWB
+txtWhite
+
+## Settings keys
+AssetBundleImageKey
+ColorEndKey
+ColorStartKey
+GlobalKey
+GlobalObjectKey
+LabeledGlobalKey
+LocalKey
+MicModeKey
+MicSensitivityKey
+MusicModeKey
+ObjectKey
+PageStorageKey
+PlayTypeKey
+ProductIndexKey
+RateKey
+ResizeImageKey
+UniqueKey
+ValueKey
+headColorKey
+headKey
+micHeadColorKey
+micHeadKey
+rainbowIndexKey
+rainbowMusicModeKey
+rainbowSyncKey
+rgbIndexKey
+rgbSyncKey
+sensitivityKey
+specifiedLogicalKey
+
+## English UI strings mentioning sync / mic / music / host / slave / reset
+ * If the lights are not displayed in synchronization, or you need to continue to select the device, please click the "Continue" button
+ una vez y el host se encender
+*  In music or microphone rhythm, the speed value is invalid, you can change the speed by adjusting the sensitivity
+* Keep a lighting device turned on, make sure that other devices are powered off, click the sync button below, and then turn on all the devices.
+* The device cannot be selected when the lights are displayed in synchronization, and only the host device can be selected for control
+* This feature requires your device to support synchronization.
+* You can also enter the settings page, click the "Sync Guide", and set the master and slave respectively
+, host: 
+.dynamic
+1. Choose a light as the host, turn it on. At the same time, make sure that other lights have been powered off
+1. Choose a lighting device as the host, power on and turn it on. Make sure other devices have been powered off or turned off
+1. Choose a lighting device as the host, power on and turn it on. Make sure other devices have been powered off or turned off 
+1. Power on the lights that need to be displayed simultaneously, and these lights will be set as slavesB
+2. Adjust the following parameters according to the actual parameters of slave lights
+2. Click the sync button below, send a sync command, and set the powered-on device as the host
+3. Click the button below to set the slave. When the setting is successful, the light will flash once and the host will automatically turn on, otherwise, please click the button again.
+3. Click the button below to set up the host light. When the setting is successful, the light will flash once and then automatically shut down 
+3. Turn on the rest of the lighting devices that need to be displayed synchronously, these devices will automatically enter the slave state, and display in synchronization with the host
+4. After the host is successfully set and shut down, you can go to the next step 
+4. Return to the control or mode page and change the display mode of the host light
+4.Una vez que el host se haya configurado y apagado correctamente, puede continuar con el siguiente paso. 
+<asynchronous suspension>
+An async operation is currently pending
+AsyncSnapshot
+Cancel Sync
+Choose a device as the host, make sure only one light is the host 
+Color display duration varies with music. This mode cannot be used when the device displays a certain color
+Configurar la luz del host
+Customize two colors, and the color will change with the music in these two color ranges
+DartAsync_fatal
+Elija un dispositivo como host, aseg
+Error event raised in event handler : error condition has been reset
+External MIC
+If you are not sure which lights can be controlled by the devices in the list, please go to the device management page or the synchronization wizard page to set them
+LaunchMusicPlayer
+MIC OFF
+MIC ON
+MIC externo
+MediaSettings{resolutionPreset: 
+Mic Rhythm Mode
+Missing end `]` to match `[` in host
+Modo de ritmo musical
+Music
+Music Rhythm Mode
+MusicModeKey
+No host specified in URI 
+No songs! The iphone can only get songs from the library of the Apple Music App.
+Paso 1: Configurar la luz del host
+PlaySpeedReset
+Power on all the lights, and click the sync button
+Reset Lights
+ResolutionPreset.
+Select a device as the slave, and the slave can be any number of lights
+Set up slave lights
+Set up the host light
+Slave
+Step 1: Set up the host light
+Step 2: Set up slave lights
+Sync
+Sync All
+Sync Guide
+Sync Lights
+Sync Reminder
+Sync Settings
+SyncSettingPage build
+Synchronization is the function of one host controlling multiple slaves to achieve consistent display
+TabMusicPage build
+The brightness changes with the music. Can be used in any display mode
+The number of lit LEDs at both ends changes with the rhythm of the music
+The number of lit LEDs changes with the rhythm of the music
+The number of lit LEDs in the middle changes with the rhythm of the music . Please set the number of pixels of the light correctly.
+This can happen if an inner synchronized block is spawned outside the block it was started from. Make sure the inner synchronized blocks are properly awaited
+When the decibel value of music exceeds a certain fixed value, switch to the next color
+asyncStarBody
+asynchronous suspension
+by a synchronously-called image error listener
+by a synchronously-called image listener
+class _FakeAsync
+com.coalar.music/songmanager
+dart:async
+dart:async-patch
+dynamic
+expected { after host before ruleset
+file:///E:/projects/LEDStrip/code/synkitt/App/SyncLightsV7/.dart_tool/flutter_build/dart_plugin_registrant.dart
+gestureSettings
+get:asyncStarBody
+ghostwhite
+host
+host-context
+localhost
+musicVisualizer
+n Apple Music.
+n de abajo para configurar la luz del host. Cuando la configuraci
+n de la luz del host
+n de un host que controla m
+n y configure el dispositivo encendido como host
+rainbowMusicModeKey
+rainbowSyncKey
+rese de que solo una luz sea el host
+reset
+resolutionPreset
+rgbSyncKey
+set:asyncStarBody
+sync_db
+tabMusic
+txtCancelSync
+txtExMic
+txtMic
+txtMusic
+txtMusicModeAutoColor
+txtMusicModeAutoColorMsg
+txtMusicModeBrightness
+txtMusicModeBrightnessMsg
+txtMusicModeCustomColor
+txtMusicModeCustomColorMsg
+txtMusicModeDancingMsg
+txtMusicModeLength
+txtMusicModePullCloseMsg
+txtMusicModeStretchMsg
+txtMusicModeTime
+txtMusicModeTimeMsg
+txtMusicModeTitle
+txtMusicPullClose
+txtReset
+txtResetHint
+txtSlave
+txtSync
+txtSyncAll
+txtSyncAllHint
+txtSyncGuide
+txtSyncHintTitle
+txtSyncHintTitle2
+txtSyncOneStep1
+txtSyncOneStep2
+txtSyncOneStep3
+txtSyncSettings
+txtSyncStep1Btn
+txtSyncStep1Hint1
+txtSyncStep1Hint2
+txtSyncStep1Hint3
+txtSyncStep1Hint4
+txtSyncStep1Title
+txtSyncStep2Btn
+txtSyncStep2Hint1
+txtSyncStep2Hint2
+txtSyncStep2Hint3
+txtSyncStep2Hint4
+txtSyncStep2Title
+txtSyncSupport
+txtSyncToSetting
+txtSyncTwoStep1
+txtSyncTwoStep11
+txtSyncTwoStep2
+txtSyncTwoStep3
+txtSyncWarnContent
+txtSyncWarnTitle

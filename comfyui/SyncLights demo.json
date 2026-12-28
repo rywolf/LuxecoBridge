@@ -1,0 +1,54 @@
+{
+  "last_node_id": 7,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1, "type": "SyncLightsColor", "pos": [40, 60], "size": [320, 180], "flags": {}, "order": 0, "mode": 0,
+      "inputs": [], "outputs": [{ "name": "status", "type": "STRING", "links": null }],
+      "properties": { "Node name for S&R": "SyncLightsColor" },
+      "widgets_values": ["All", 255, 0, 0, 255]
+    },
+    {
+      "id": 2, "type": "SyncLightsEffect", "pos": [400, 60], "size": [360, 180], "flags": {}, "order": 1, "mode": 4,
+      "inputs": [], "outputs": [{ "name": "status", "type": "STRING", "links": null }],
+      "properties": { "Node name for S&R": "SyncLightsEffect" },
+      "widgets_values": ["All", "Rainbow: RGB Rainbow", 60, 8, 255]
+    },
+    {
+      "id": 3, "type": "SyncLightsPattern", "pos": [800, 60], "size": [320, 150], "flags": {}, "order": 2, "mode": 4,
+      "inputs": [], "outputs": [{ "name": "status", "type": "STRING", "links": null }],
+      "properties": { "Node name for S&R": "SyncLightsPattern" },
+      "widgets_values": ["All", "Rainbow", 60, 255]
+    },
+    {
+      "id": 4, "type": "SyncLightsPower", "pos": [1160, 60], "size": [260, 100], "flags": {}, "order": 3, "mode": 4,
+      "inputs": [], "outputs": [{ "name": "status", "type": "STRING", "links": null }],
+      "properties": { "Node name for S&R": "SyncLightsPower" },
+      "widgets_values": ["All", "on"]
+    },
+    {
+      "id": 5, "type": "LoadImage", "pos": [40, 320], "size": [320, 320], "flags": {}, "order": 4, "mode": 4,
+      "inputs": [],
+      "outputs": [{ "name": "IMAGE", "type": "IMAGE", "links": [1] }, { "name": "MASK", "type": "MASK", "links": null }],
+      "properties": { "Node name for S&R": "LoadImage" },
+      "widgets_values": ["example.png", "image"]
+    },
+    {
+      "id": 6, "type": "SyncLightsImageToBars", "pos": [400, 320], "size": [360, 170], "flags": {}, "order": 5, "mode": 4,
+      "inputs": [{ "name": "image", "type": "IMAGE", "link": 1 }],
+      "outputs": [{ "name": "image", "type": "IMAGE", "links": null }, { "name": "colors", "type": "STRING", "links": null }],
+      "properties": { "Node name for S&R": "SyncLightsImageToBars" },
+      "widgets_values": ["columns (left to right)", 1.3, 255]
+    },
+    {
+      "id": 7, "type": "Note", "pos": [800, 260], "size": [620, 260], "flags": {}, "order": 6, "mode": 0,
+      "inputs": [], "outputs": [], "properties": {},
+      "widgets_values": ["SyncLights demo\n\nEach node drives the Bluetooth pixel bars when the workflow is queued. Only the Color node is active; the others are bypassed (purple). Select one and press Ctrl+B to switch it on.\n\n- bar: All, or one bar by light ID (1-6). Bars must have their IDs set in the Sync Lights app (Settings > Manage Lights > Save to Light, one bar powered at a time).\n- Effect: 280+ built-in effects from the app. speed 1-100, LEDs per group, brightness.\n- Image to Bars: splits an image into one strip per bar and sends each strip's average color. Connect it after any image generator to light the room to match the picture.\n\nThe first run starts the BLE bridge automatically (bridge\\dist\\blebridge.exe). Bars update about 3 per second, so 'All' with an effect takes a few seconds to reach all six."]
+    }
+  ],
+  "links": [[1, 5, 0, 6, 0, "IMAGE"]],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

@@ -1,0 +1,2626 @@
+{
+    "comment":  "Synkitt Sync Lights DMX-\u003eBLE bridge. DMX footprint = GDTF \u0027Standard 9ch\u0027: 1 Dimmer, 2 Red, 3 Green, 4 Blue, 5 Pattern, 6 Mode, 7 Speed, 8 LEDs per group, 9 Control. Each pattern/mode entry is an effect template captured from the app: flag = byte 9, code = byte 10 (motion+direction; Rainbow normal 90 / reverse 10 / mirror 21 / mirror-reverse A1, Strobe 03), palette = byte 12 (82 RGB, 83 two-color, 86 seven colors), group = byte 14 (omit to take it from DMX channel 8), tail = bytes 15-20 (color indices R=0 G=2 B=4 W=6). Entries without a code are ignored until captured.",
+    "universe":  0,
+    "startAddress":  1,
+    "lightId":  1,
+    "maxLedsPerGroup":  40,
+    "artnetPort":  6454,
+    "sacnPort":  5568,
+    "minSendIntervalMs":  180,
+    "advertiseMs":  160,
+    "patterns":  [
+                     {
+                         "dmxFrom":  10,
+                         "name":  "Rainbow",
+                         "flag":  "01",
+                         "code":  "90",
+                         "palette":  "86",
+                         "group":  "08",
+                         "tail":  "00 01 02 03 04 05"
+                     },
+                     {
+                         "dmxFrom":  20,
+                         "name":  "7 Colors Wave",
+                         "flag":  "01",
+                         "code":  "92",
+                         "palette":  "86",
+                         "group":  "08",
+                         "tail":  "00 01 02 03 04 05"
+                     },
+                     {
+                         "dmxFrom":  30,
+                         "name":  "Forward Rainbow",
+                         "flag":  "01",
+                         "code":  "B8",
+                         "palette":  "86",
+                         "group":  "08",
+                         "tail":  "00 01 02 03 04 05"
+                     },
+                     {
+                         "dmxFrom":  40,
+                         "name":  "Pattern A2",
+                         "flag":  "01",
+                         "code":  "A2",
+                         "palette":  "86",
+                         "group":  "08",
+                         "tail":  "00 01 02 03 04 05"
+                     },
+                     {
+                         "dmxFrom":  50,
+                         "name":  "Pattern 33",
+                         "flag":  "01",
+                         "code":  "33",
+                         "palette":  "86",
+                         "group":  "01",
+                         "tail":  "00 01 02 03 04 05"
+                     }
+                 ],
+    "fixtures":  [
+                     {
+                         "name":  "Bar 1",
+                         "startAddress":  1,
+                         "lightId":  1
+                     },
+                     {
+                         "name":  "Bar 2",
+                         "startAddress":  11,
+                         "lightId":  2
+                     },
+                     {
+                         "name":  "Bar 3",
+                         "startAddress":  21,
+                         "lightId":  3
+                     },
+                     {
+                         "name":  "Bar 4",
+                         "startAddress":  31,
+                         "lightId":  4
+                     },
+                     {
+                         "name":  "Bar 5",
+                         "startAddress":  41,
+                         "lightId":  5
+                     },
+                     {
+                         "name":  "Bar 6",
+                         "startAddress":  51,
+                         "lightId":  6
+                     },
+                     {
+                         "name":  "All bars",
+                         "startAddress":  61,
+                         "lightId":  255
+                     }
+                 ],
+    "modes":  [
+                  {
+                      "dmxFrom":  256,
+                      "name":  "RGB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "90",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  384,
+                      "name":  "Reverse RGB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "10",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  512,
+                      "name":  "Mirror Reverse RGB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "A1",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  640,
+                      "name":  "7 Colors Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "01",
+                      "code":  "90",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  768,
+                      "name":  "Reverse 7 Colors Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "01",
+                      "code":  "10",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  896,
+                      "name":  "Mirror 7 Colors Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "01",
+                      "code":  "21",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  1024,
+                      "name":  "Mirror Reverse 7 Colors Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "01",
+                      "code":  "A1",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  1152,
+                      "name":  "RB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "90",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  1280,
+                      "name":  "Reverse RB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "10",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  1408,
+                      "name":  "Mirror Reverse RB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "A1",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  1536,
+                      "name":  "RG Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "90",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  1664,
+                      "name":  "Reverse RG Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "10",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  1792,
+                      "name":  "Mirror Reverse RG Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "A1",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  1920,
+                      "name":  "GB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "90",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  2048,
+                      "name":  "Reverse GB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "10",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  2176,
+                      "name":  "Mirror Reverse GB Rainbow",
+                      "motion":  "Rainbow",
+                      "flag":  "00",
+                      "code":  "A1",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  2304,
+                      "name":  "RGB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "11",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  2432,
+                      "name":  "Reverse RGB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "91",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  2560,
+                      "name":  "Mirror RGB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "22",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  2688,
+                      "name":  "7 Colors Running",
+                      "motion":  "Running",
+                      "flag":  "01",
+                      "code":  "11",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  2816,
+                      "name":  "Mirror 7 Colors Running",
+                      "motion":  "Running",
+                      "flag":  "01",
+                      "code":  "22",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  2944,
+                      "name":  "RB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "11",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  3072,
+                      "name":  "Reverse RB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "91",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  3200,
+                      "name":  "Mirror RB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "22",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  3328,
+                      "name":  "RG Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "11",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  3456,
+                      "name":  "Reverse RG Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "91",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  3584,
+                      "name":  "GB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "11",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  3712,
+                      "name":  "Reverse GB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "91",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  3840,
+                      "name":  "Mirror GB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "22",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  3968,
+                      "name":  "WB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "11",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  4096,
+                      "name":  "Reverse WB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "91",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  4224,
+                      "name":  "Mirror WB Running",
+                      "motion":  "Running",
+                      "flag":  "00",
+                      "code":  "22",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  4352,
+                      "name":  "RGB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "92",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  4480,
+                      "name":  "Reverse RGB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "12",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  4608,
+                      "name":  "Mirror Reverse RGB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "B1",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  4736,
+                      "name":  "7 Colors Wave",
+                      "motion":  "Wave",
+                      "flag":  "01",
+                      "code":  "92",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  4864,
+                      "name":  "Reverse 7 Colors Wave",
+                      "motion":  "Wave",
+                      "flag":  "01",
+                      "code":  "12",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  4992,
+                      "name":  "Mirror 7 Colors Wave",
+                      "motion":  "Wave",
+                      "flag":  "01",
+                      "code":  "31",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  5120,
+                      "name":  "Mirror Reverse 7 Colors Wave",
+                      "motion":  "Wave",
+                      "flag":  "01",
+                      "code":  "B1",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  5248,
+                      "name":  "RB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "92",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  5376,
+                      "name":  "Reverse RB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "12",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  5504,
+                      "name":  "Mirror Reverse RB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "B1",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  5632,
+                      "name":  "RG Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "92",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  5760,
+                      "name":  "Reverse RG Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "12",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  5888,
+                      "name":  "Mirror Reverse RG Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "B1",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  6016,
+                      "name":  "GB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "92",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  6144,
+                      "name":  "Reverse GB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "12",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  6272,
+                      "name":  "Mirror Reverse GB Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "B1",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  6400,
+                      "name":  "White Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "92",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  6528,
+                      "name":  "Reverse White Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "12",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  6656,
+                      "name":  "Mirror Reverse White Wave",
+                      "motion":  "Wave",
+                      "flag":  "00",
+                      "code":  "B1",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  6784,
+                      "name":  "RGB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "19",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  6912,
+                      "name":  "Reverse RGB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "99",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  7040,
+                      "name":  "Mirror Reverse RGB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "B2",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  7168,
+                      "name":  "7 Colors Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "01",
+                      "code":  "19",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  7296,
+                      "name":  "Reverse 7 Colors Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "01",
+                      "code":  "99",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  7424,
+                      "name":  "Mirror 7 Colors Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "01",
+                      "code":  "32",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  7552,
+                      "name":  "Mirror Reverse 7 Colors Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "01",
+                      "code":  "B2",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  7680,
+                      "name":  "RB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "19",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  7808,
+                      "name":  "Reverse RB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "99",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  7936,
+                      "name":  "Mirror Reverse RB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "B2",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  8064,
+                      "name":  "RG Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "19",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  8192,
+                      "name":  "Reverse RG Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "99",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  8320,
+                      "name":  "Mirror Reverse RG Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "B2",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  8448,
+                      "name":  "GB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "19",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  8576,
+                      "name":  "Reverse GB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "99",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  8704,
+                      "name":  "Mirror Reverse GB Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "B2",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  8832,
+                      "name":  "White Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "19",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  8960,
+                      "name":  "Reverse White Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "99",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  9088,
+                      "name":  "Mirror Reverse White Tailing",
+                      "motion":  "Tailing",
+                      "flag":  "00",
+                      "code":  "B2",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  9216,
+                      "name":  "RGB Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "00",
+                      "code":  "13",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  9344,
+                      "name":  "7 Colors Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "01",
+                      "code":  "13",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  9472,
+                      "name":  "RGB Rainbow Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "00",
+                      "code":  "23",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  9600,
+                      "name":  "Reverse RGB Rainbow Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "00",
+                      "code":  "A3",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  9728,
+                      "name":  "Reverse 7 Colors Rainbow Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "01",
+                      "code":  "A3",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  9856,
+                      "name":  "RGB Running Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "00",
+                      "code":  "33",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  9984,
+                      "name":  "7 Colors Running Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "01",
+                      "code":  "33",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  10112,
+                      "name":  "RGB Wave Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "00",
+                      "code":  "43",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  10240,
+                      "name":  "Reverse RGB Wave Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "00",
+                      "code":  "C3",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  10368,
+                      "name":  "Reverse 7 Colors Wave Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "01",
+                      "code":  "C3",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  10496,
+                      "name":  "RGB Tailing Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "00",
+                      "code":  "53",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  10624,
+                      "name":  "7 Colors Tailing Stretch",
+                      "motion":  "Stretch",
+                      "flag":  "01",
+                      "code":  "53",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  10752,
+                      "name":  "RGB Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "94",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  10880,
+                      "name":  "Reverse RGB Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "94",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  11008,
+                      "name":  "Mirror RGB Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "1A",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  11136,
+                      "name":  "Mirror Reverse RGB Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "9A",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  11264,
+                      "name":  "7 Colors Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "14",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  11392,
+                      "name":  "Reverse 7 Colors Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "94",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  11520,
+                      "name":  "Mirror 7 Colors Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "1A",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  11648,
+                      "name":  "Mirror Reverse 7 Colors Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "9A",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  11776,
+                      "name":  "Reverse RGB Rainbow Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "A4",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  11904,
+                      "name":  "Mirror RGB Rainbow Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "2A",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  12032,
+                      "name":  "Mirror Reverse RGB Rainbow Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "AA",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  12160,
+                      "name":  "7 Colors Rainbow Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "24",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  12288,
+                      "name":  "Reverse 7 Colors Rainbow Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "A4",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  12416,
+                      "name":  "Mirror 7 Colors Rainbow Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "2A",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  12544,
+                      "name":  "Mirror Reverse 7 Colors Rainbow Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "AA",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  12672,
+                      "name":  "Reverse RGB Running Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "B4",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  12800,
+                      "name":  "Mirror RGB Running Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "3A",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  12928,
+                      "name":  "Mirror Reverse RGB Running Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "BA",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  13056,
+                      "name":  "7 Colors Running Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "34",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  13184,
+                      "name":  "Reverse 7 Colors Running Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "B4",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  13312,
+                      "name":  "Mirror 7 Colors Running Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "3A",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  13440,
+                      "name":  "Mirror Reverse 7 Colors Running Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "BA",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  13568,
+                      "name":  "Reverse RGB Wave Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "C4",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  13696,
+                      "name":  "Mirror RGB Wave Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "4A",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  13824,
+                      "name":  "Mirror Reverse RGB Wave Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "CA",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  13952,
+                      "name":  "7 Colors Wave Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "44",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  14080,
+                      "name":  "Reverse 7 Colors Wave Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "C4",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  14208,
+                      "name":  "Mirror 7 Colors Wave Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "4A",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  14336,
+                      "name":  "Mirror Reverse 7 Colors Wave Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "CA",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  14464,
+                      "name":  "Reverse RGB Tailing Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "D4",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  14592,
+                      "name":  "Mirror RGB Tailing Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "5A",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  14720,
+                      "name":  "Mirror Reverse RGB Tailing Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "00",
+                      "code":  "DA",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  14848,
+                      "name":  "7 Colors Tailing Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "54",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  14976,
+                      "name":  "Reverse 7 Colors Tailing Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "D4",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  15104,
+                      "name":  "Mirror Reverse 7 Colors Tailing Stretch Out",
+                      "motion":  "Meteor",
+                      "flag":  "01",
+                      "code":  "DA",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  15232,
+                      "name":  "RGB Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "00",
+                      "code":  "98",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  15360,
+                      "name":  "Reverse RGB Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "00",
+                      "code":  "98",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  15488,
+                      "name":  "7 Colors Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "18",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  15616,
+                      "name":  "Reverse 7 Colors Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "98",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  15744,
+                      "name":  "RGB Rainbow Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "00",
+                      "code":  "28",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  15872,
+                      "name":  "Reverse RGB Rainbow Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "00",
+                      "code":  "A8",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  16000,
+                      "name":  "7 Colors Rainbow Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "28",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  16128,
+                      "name":  "Reverse 7 Colors Rainbow Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "A8",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  16256,
+                      "name":  "Reverse RGB Running Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "00",
+                      "code":  "B8",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  16384,
+                      "name":  "7 Colors Running Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "38",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  16512,
+                      "name":  "Reverse 7 Colors Running Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "B8",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  16640,
+                      "name":  "RGB Wave Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "00",
+                      "code":  "48",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  16768,
+                      "name":  "Reverse RGB Wave Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "00",
+                      "code":  "C8",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  16896,
+                      "name":  "7 Colors Wave Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "48",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  17024,
+                      "name":  "Reverse 7 Colors Wave Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "C8",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  17152,
+                      "name":  "Reverse RGB Tailing Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "00",
+                      "code":  "D8",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  17280,
+                      "name":  "7 Colors Tailing Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "58",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  17408,
+                      "name":  "Reverse 7 Colors Tailing Pull-Close",
+                      "motion":  "Pull-Close",
+                      "flag":  "01",
+                      "code":  "D8",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  17536,
+                      "name":  "RGB Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "16",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  17664,
+                      "name":  "Reverse RGB Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "96",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  17792,
+                      "name":  "Mirror Reverse RGB Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "9B",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  17920,
+                      "name":  "Mirror RGB Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "1B",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  18048,
+                      "name":  "7 Colors Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "16",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  18176,
+                      "name":  "Reverse 7 Colors Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "96",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  18304,
+                      "name":  "Mirror 7 Colors Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "1B",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  18432,
+                      "name":  "Mirror Reverse 7 Colors Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "9B",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  18560,
+                      "name":  "RGB Rainbow Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "26",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  18688,
+                      "name":  "Reverse RGB Rainbow Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "A6",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  18816,
+                      "name":  "Mirror RGB Rainbow Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "2B",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  18944,
+                      "name":  "Mirror Reverse RGB Rainbow Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "AB",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  19072,
+                      "name":  "7 Colors Rainbow Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "26",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  19200,
+                      "name":  "Reverse 7 Colors Rainbow Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "A6",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  19328,
+                      "name":  "Mirror 7 Colors Rainbow Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "2B",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  19456,
+                      "name":  "Mirror Reverse 7 Colors Rainbow Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "AB",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  19584,
+                      "name":  "RGB Running Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "36",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  19712,
+                      "name":  "Reverse RGB Running Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "B6",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  19840,
+                      "name":  "Mirror RGB Running Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "3B",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  19968,
+                      "name":  "Mirror Reverse RGB Running Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "BB",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  20096,
+                      "name":  "7 Colors Running Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "36",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  20224,
+                      "name":  "Reverse 7 Colors Running Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "B6",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  20352,
+                      "name":  "Mirror 7 Colors Running Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "3B",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  20480,
+                      "name":  "Mirror Reverse 7 Colors Running Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "BB",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  20608,
+                      "name":  "RGB Wave Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "46",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  20736,
+                      "name":  "Reverse RGB Wave Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "C6",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  20864,
+                      "name":  "Mirror RGB Wave Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "4B",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  20992,
+                      "name":  "Mirror Reverse RGB Wave Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "CB",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  21120,
+                      "name":  "7 Colors Wave Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "46",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  21248,
+                      "name":  "Reverse 7 Colors Wave Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "C6",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  21376,
+                      "name":  "Mirror 7 Colors Wave Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "4B",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  21504,
+                      "name":  "Mirror Reverse 7 Colors Wave Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "CB",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  21632,
+                      "name":  "RGB Tailing Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "56",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  21760,
+                      "name":  "Reverse RGB Tailing Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "D6",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  21888,
+                      "name":  "Mirror RGB Tailing Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "5B",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  22016,
+                      "name":  "Mirror Reverse RGB Tailing Stack",
+                      "motion":  "Stack",
+                      "flag":  "00",
+                      "code":  "DB",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  22144,
+                      "name":  "7 Colors Tailing Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "56",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  22272,
+                      "name":  "Reverse 7 Colors Tailing Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "D6",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  22400,
+                      "name":  "Mirror 7 Colors Tailing Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "5B",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  22528,
+                      "name":  "Mirror Reverse 7 Colors Tailing Stack",
+                      "motion":  "Stack",
+                      "flag":  "01",
+                      "code":  "DB",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  22656,
+                      "name":  "RGB Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "17",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  22784,
+                      "name":  "Reverse RGB Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "97",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  22912,
+                      "name":  "Mirror RGB Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "1C",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  23040,
+                      "name":  "Mirror Reverse RGB Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "9C",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  23168,
+                      "name":  "7 Colors Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "17",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  23296,
+                      "name":  "Reverse 7 Colors Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "97",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  23424,
+                      "name":  "Mirror 7 Colors Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "1C",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  23552,
+                      "name":  "Mirror Reverse 7 Colors Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "9C",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  23680,
+                      "name":  "RGB Rainbow Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "27",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  23808,
+                      "name":  "Reverse RGB Rainbow Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "A7",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  23936,
+                      "name":  "Mirror RGB Rainbow Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "2C",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  24064,
+                      "name":  "Mirror Reverse RGB Rainbow Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "AC",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  24192,
+                      "name":  "7 Colors Rainbow Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "27",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  24320,
+                      "name":  "Reverse 7 Colors Rainbow Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "A7",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  24448,
+                      "name":  "Mirror 7 Colors Rainbow Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "2C",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  24576,
+                      "name":  "Mirror Reverse 7 Colors Rainbow Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "AC",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  24704,
+                      "name":  "RGB Running Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "37",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  24832,
+                      "name":  "Reverse RGB Running Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "B7",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  24960,
+                      "name":  "Mirror RGB Running Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "3C",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  25088,
+                      "name":  "Mirror Reverse RGB Running Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "BC",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  25216,
+                      "name":  "7 Colors Running Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "37",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  25344,
+                      "name":  "Reverse 7 Colors Running Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "B7",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  25472,
+                      "name":  "Mirror 7 Colors Running Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "3C",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  25600,
+                      "name":  "Mirror Reverse 7 Colors Running Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "BC",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  25728,
+                      "name":  "RGB Wave Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "47",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  25856,
+                      "name":  "Reverse RGB Wave Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "C7",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  25984,
+                      "name":  "Mirror RGB Wave Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "4C",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  26112,
+                      "name":  "7 Colors Wave Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "47",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  26240,
+                      "name":  "Reverse 7 Colors Wave Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "C7",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  26368,
+                      "name":  "Mirror 7 Colors Wave Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "4C",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  26496,
+                      "name":  "Mirror Reverse 7 Colors Wave Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "CC",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  26624,
+                      "name":  "RGB Tailing Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "57",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  26752,
+                      "name":  "Reverse RGB Tailing Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "D7",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  26880,
+                      "name":  "Mirror RGB Tailing Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "5C",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  27008,
+                      "name":  "Mirror Reverse RGB Tailing Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "00",
+                      "code":  "DC",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  27136,
+                      "name":  "7 Colors Tailing Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "57",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  27264,
+                      "name":  "Reverse 7 Colors Tailing Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "D7",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  27392,
+                      "name":  "Mirror 7 Colors Tailing Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "5C",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  27520,
+                      "name":  "Mirror Reverse 7 Colors Tailing Stack-Pop",
+                      "motion":  "Stack-Pop",
+                      "flag":  "01",
+                      "code":  "DC",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  27648,
+                      "name":  "RGB Fast Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  27776,
+                      "name":  "YPC Fast Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "82",
+                      "tail":  "01 03 05 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  27904,
+                      "name":  "6 Colors Fast Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "87",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  28032,
+                      "name":  "7 Colors Fast Fade",
+                      "motion":  "Fade",
+                      "flag":  "01",
+                      "code":  "02",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  28160,
+                      "name":  "RGB Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  28288,
+                      "name":  "YPC Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "82",
+                      "tail":  "01 03 05 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  28416,
+                      "name":  "7 Colors Fade",
+                      "motion":  "Fade",
+                      "flag":  "01",
+                      "code":  "02",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  28544,
+                      "name":  "RG Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  28672,
+                      "name":  "GB Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  28800,
+                      "name":  "RW Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "83",
+                      "tail":  "00 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  28928,
+                      "name":  "GW Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "83",
+                      "tail":  "02 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  29056,
+                      "name":  "YP Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "83",
+                      "tail":  "01 05 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  29184,
+                      "name":  "YC Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "83",
+                      "tail":  "01 03 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  29312,
+                      "name":  "PC Fade",
+                      "motion":  "Fade",
+                      "flag":  "00",
+                      "code":  "02",
+                      "palette":  "83",
+                      "tail":  "03 05 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  29440,
+                      "name":  "RGB Fast Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  29568,
+                      "name":  "YPC Fast Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "82",
+                      "tail":  "01 03 05 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  29696,
+                      "name":  "6 Colors Fast Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "87",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  29824,
+                      "name":  "7 Colors Fast Flash",
+                      "motion":  "Flash",
+                      "flag":  "01",
+                      "code":  "01",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  29952,
+                      "name":  "RGB Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  30080,
+                      "name":  "YPC Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "82",
+                      "tail":  "01 03 05 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  30208,
+                      "name":  "6 Colors Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "87",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  30336,
+                      "name":  "7 Colors Flash",
+                      "motion":  "Flash",
+                      "flag":  "01",
+                      "code":  "01",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  30464,
+                      "name":  "RG Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  30592,
+                      "name":  "RB Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  30720,
+                      "name":  "GB Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  30848,
+                      "name":  "RW Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "00 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  30976,
+                      "name":  "GW Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "02 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  31104,
+                      "name":  "BW Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "04 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  31232,
+                      "name":  "YP Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "01 05 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  31360,
+                      "name":  "YC Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "01 03 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  31488,
+                      "name":  "PC Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "03 05 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  31616,
+                      "name":  "WB Flash",
+                      "motion":  "Flash",
+                      "flag":  "00",
+                      "code":  "01",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  31744,
+                      "name":  "RGB Fast Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  31872,
+                      "name":  "YPC Fast Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "82",
+                      "tail":  "01 03 05 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  32000,
+                      "name":  "6 Colors Fast Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "87",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  32128,
+                      "name":  "7 Colors Fast Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "01",
+                      "code":  "04",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  32256,
+                      "name":  "RGB Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  32384,
+                      "name":  "YPC Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "82",
+                      "tail":  "01 03 05 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  32512,
+                      "name":  "6 Colors Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "87",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  32640,
+                      "name":  "7 Colors Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "01",
+                      "code":  "04",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  32768,
+                      "name":  "RG Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  32896,
+                      "name":  "RB Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  33024,
+                      "name":  "GB Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  33152,
+                      "name":  "RW Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "00 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  33280,
+                      "name":  "GW Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "02 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  33408,
+                      "name":  "BW Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "04 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  33536,
+                      "name":  "YP Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "01 05 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  33664,
+                      "name":  "YC Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "01 03 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  33792,
+                      "name":  "PC Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "03 05 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  33920,
+                      "name":  "WB Smooth",
+                      "motion":  "Smooth",
+                      "flag":  "00",
+                      "code":  "04",
+                      "palette":  "83",
+                      "tail":  "06 27 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  34048,
+                      "name":  "RGB Fast Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  34176,
+                      "name":  "YPC Fast Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "82",
+                      "tail":  "01 03 05 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  34304,
+                      "name":  "6 Colors Fast Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "87",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  34432,
+                      "name":  "7 Colors Fast Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "01",
+                      "code":  "03",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  34560,
+                      "name":  "RGB Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "82",
+                      "tail":  "00 02 04 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  34688,
+                      "name":  "YPC Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "82",
+                      "tail":  "01 03 05 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  34816,
+                      "name":  "6 Colors Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "87",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  34944,
+                      "name":  "7 Colors Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "01",
+                      "code":  "03",
+                      "palette":  "86",
+                      "tail":  "00 01 02 03 04 05"
+                  },
+                  {
+                      "dmxFrom":  35072,
+                      "name":  "RG Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "00 02 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  35200,
+                      "name":  "RB Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "00 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  35328,
+                      "name":  "BG Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "02 04 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  35456,
+                      "name":  "RW Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "00 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  35584,
+                      "name":  "WG Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "02 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  35712,
+                      "name":  "WB Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "04 06 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  35840,
+                      "name":  "YP Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "01 05 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  35968,
+                      "name":  "CY Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "01 03 00 00 00 00"
+                  },
+                  {
+                      "dmxFrom":  36096,
+                      "name":  "CP Strobe",
+                      "motion":  "Strobe",
+                      "flag":  "00",
+                      "code":  "03",
+                      "palette":  "83",
+                      "tail":  "03 05 00 00 00 00"
+                  }
+              ]
+}

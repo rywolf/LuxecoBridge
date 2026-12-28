@@ -1,0 +1,7 @@
+# Optional: native Windows BLE advertising from Python (otherwise blebridge.exe is used).
+winrt-runtime
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Devices.Bluetooth
+winrt-Windows.Devices.Bluetooth.Advertisement
+winrt-Windows.Storage.Streams

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+bridge/bin/
+bridge/obj/
+bridge/dist/*.exe
+bridge/dist/*.pdb
+Sync Lights.bat
